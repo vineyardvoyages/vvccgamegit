@@ -1,413 +1,203 @@
-// Curated wine questions generated from unique, reviewed concepts.
-// Each concept produces exactly one question. Distractors are selected only
-// from a comparable subgroup, and every answer teaches why it is right or wrong.
+// Curated regional questions and generated wine terminology questions.
 
-const REGION_FACTS = [
+const REGION_QUESTIONS = [
   {
-    "conceptId": "region:vouvray, france",
-    "region": "Vouvray, France",
-    "association": "Chenin Blanc in styles from dry to sweet and sparkling",
-    "explanation": "Vouvray in the Loire Valley is based on Chenin Blanc and can produce still or sparkling wines across sweetness levels.",
-    "subGroup": "france"
+    conceptId: 'region:vouvray, france',
+    question: 'A Loire Valley producer grows Chenin Blanc in Vouvray. Which range of wines can that one grape make there?',
+    correctAnswer: 'Dry, sweet, and sparkling whites',
+    explanation: 'Vouvray shows how versatile Chenin Blanc is. It can make dry or sweet still wine, as well as sparkling wine.',
+    wrongAnswerExplanations: {
+      'Dry still whites only': 'Vouvray also makes sweet and sparkling whites from Chenin Blanc.',
+      'Sweet still whites only': 'Sweet Vouvray is one style alongside dry and sparkling versions.',
+      'Sparkling whites only': 'Sparkling Vouvray is common, and the region also makes still wines.'
+    }
   },
   {
-    "conceptId": "region:muscadet sèvre et maine, france",
-    "region": "Muscadet Sèvre et Maine, France",
-    "association": "Melon de Bourgogne, often aged on its lees",
-    "explanation": "Muscadet Sèvre et Maine is made from Melon de Bourgogne and is often labeled sur lie.",
-    "subGroup": "france"
+    conceptId: 'region:beaujolais, france',
+    question: 'Which grape gives most red Beaujolais its fresh red-fruit character?',
+    correctAnswer: 'Gamay',
+    explanation: 'Gamay is the signature red grape of Beaujolais, where it makes everything from light, fruity Nouveau to more structured wines.',
+    wrongAnswerExplanations: {
+      'Pinot Noir': 'Pinot Noir is the classic red grape in neighboring Burgundy.',
+      'Merlot': 'Merlot is a principal red grape of Bordeaux, especially on the Right Bank.',
+      'Syrah': 'Syrah is the signature red grape of the northern Rhône.'
+    }
   },
   {
-    "conceptId": "region:beaujolais, france",
-    "region": "Beaujolais, France",
-    "association": "Gamay-based red wine",
-    "explanation": "Beaujolais is best known for red wines made from Gamay.",
-    "subGroup": "france"
+    conceptId: 'region:provence, france',
+    question: 'Which style would you highlight as Provence’s signature on a French wine list?',
+    correctAnswer: 'Pale, dry rosé',
+    explanation: 'Provence is especially known for its pale, dry rosés, often with red-fruit and citrus notes.',
+    wrongAnswerExplanations: {
+      'Sweet, golden dessert white': 'Sweet golden wines are more closely associated with Sauternes in Bordeaux.',
+      'Full-bodied, dark Syrah': 'Syrah-led reds are a signature of the northern Rhône.',
+      'Dry, Chardonnay-based sparkling white': 'Chardonnay-based sparkling wine is more closely associated with Champagne.'
+    }
   },
   {
-    "conceptId": "region:côte-rôtie, france",
-    "region": "Côte-Rôtie, France",
-    "association": "Syrah, with limited Viognier co-fermentation permitted",
-    "explanation": "Côte-Rôtie is a Northern Rhône appellation centered on Syrah; a small proportion of Viognier may be co-fermented.",
-    "subGroup": "france"
+    conceptId: 'region:etna rosso, italy',
+    question: 'Which feature shapes many of the vineyard soils on the slopes of Mount Etna in Sicily?',
+    correctAnswer: 'Broken-down lava and volcanic ash',
+    explanation: 'Vineyards on Mount Etna sit on volcanic material from eruptions, including weathered lava and ash.',
+    wrongAnswerExplanations: {
+      'Chalk formed from ancient seabeds': 'Chalk is a hallmark of parts of Champagne. Etna’s signature soils come from the volcano.',
+      'Silt deposited by rivers on floodplains': 'River deposits can build floodplain soils. Etna’s slopes are shaped by eruptions.',
+      'Deep peat laid down in wetlands': 'Peat forms from plant material in wet ground. Etna’s vineyard soils come largely from volcanic material.'
+    }
   },
   {
-    "conceptId": "region:condrieu, france",
-    "region": "Condrieu, France",
-    "association": "Still white wine made from Viognier",
-    "explanation": "Condrieu is a Northern Rhône appellation devoted to Viognier.",
-    "subGroup": "france"
+    conceptId: 'region:vinho verde, portugal',
+    question: 'What would you typically expect from a classic young white Vinho Verde?',
+    correctAnswer: 'Light body, bright acidity, and sometimes a gentle spritz',
+    explanation: 'Many white Vinho Verdes are made to drink young, with fresh acidity and modest alcohol. Some have a little fizz.',
+    wrongAnswerExplanations: {
+      'Full body, soft acidity, and pronounced new oak': 'That describes a richer barrel-aged white. The classic young Vinho Verde style emphasizes freshness.',
+      'High alcohol with caramel and dried-fruit notes': 'That profile is more typical of an aged fortified wine such as Madeira.',
+      'Intense sweetness and the richness of a dessert wine': 'Sweet dessert wines emphasize concentrated sugar. The classic young white Vinho Verde is usually light and refreshing.'
+    }
   },
   {
-    "conceptId": "region:bandol, france",
-    "region": "Bandol, France",
-    "association": "Mourvèdre-led red wine",
-    "explanation": "Bandol in Provence is especially associated with structured red wines led by Mourvèdre.",
-    "subGroup": "france"
+    conceptId: 'region:madeira, portugal',
+    question: 'Which treatment gives traditional Madeira much of its distinctive nutty, caramelized character?',
+    correctAnswer: 'Controlled exposure to heat and oxygen',
+    explanation: 'Madeira develops its signature character through warming and oxidative aging.',
+    wrongAnswerExplanations: {
+      'Second fermentation in a sealed bottle': 'Bottle fermentation traps carbon dioxide for traditional-method sparkling wine.',
+      'Cold storage in a sealed stainless-steel tank': 'Cold, protected storage helps retain fresh aromas and limits oxidation.',
+      'Aging under a floating layer of yeast': 'A floating yeast layer shapes styles such as Fino Sherry and limits their contact with oxygen.'
+    }
   },
   {
-    "conceptId": "region:provence, france",
-    "region": "Provence, France",
-    "association": "Dry rosé as a signature regional style",
-    "explanation": "Provence is internationally identified with pale, dry rosé, though it also makes red and white wine.",
-    "subGroup": "france"
+    conceptId: 'region:tokaj, hungary',
+    question: 'To make Hungary’s sweet Tokaji Aszú, what do winemakers add to must or base wine?',
+    correctAnswer: 'Individually picked grapes concentrated by noble rot',
+    explanation: 'Winemakers steep shriveled, noble-rot-affected Aszú berries in must or base wine to extract sugar, acidity, and flavor.',
+    wrongAnswerExplanations: {
+      'Juice pressed from frozen grapes': 'Pressing grapes while frozen is how icewine gets its concentrated juice.',
+      'A dose of sugar syrup after removing yeast sediment': 'That describes dosage after disgorgement in sparkling-wine production.',
+      'Grape spirit to halt fermentation': 'Adding grape spirit during fermentation is used to make fortified wines such as Port.'
+    }
   },
   {
-    "conceptId": "region:vin jaune in the jura, france",
-    "region": "Vin Jaune in the Jura, France",
-    "association": "Savagnin aged under a veil of yeast",
-    "explanation": "Vin Jaune is a Jura specialty made from Savagnin and matured oxidatively under a yeast veil.",
-    "subGroup": "france"
+    conceptId: 'region:santorini, greece',
+    question: 'How do growers on windy Santorini traditionally train vines to shelter the grapes?',
+    correctAnswer: 'Weave the canes into a low basket around the fruit',
+    explanation: 'Growers weave vines into low baskets called kouloura. The fruit grows inside, where the canes help shield it from strong winds.',
+    wrongAnswerExplanations: {
+      'Raise the fruit high above the ground on a pergola': 'A pergola holds the canopy overhead. Santorini’s baskets keep the fruit near the ground.',
+      'Tie the shoots upright on a vertical trellis': 'Vertical trellises arrange shoots in a wall. The traditional baskets wrap the canes around the fruit.',
+      'Fan out the canes on two widely spaced horizontal wires': 'A divided canopy spreads growth apart. The baskets provide shelter by enclosing the fruit.'
+    }
   },
   {
-    "conceptId": "region:brunello di montalcino, italy",
-    "region": "Brunello di Montalcino, Italy",
-    "association": "Sangiovese-based red wine",
-    "explanation": "Brunello di Montalcino in Tuscany is made from Sangiovese, locally known as Brunello.",
-    "subGroup": "italy"
+    conceptId: 'region:napa valley, california',
+    question: 'Which grape is most closely associated with Napa Valley’s flagship red wines?',
+    correctAnswer: 'Cabernet Sauvignon',
+    explanation: 'Cabernet Sauvignon is the best-known red grape of Napa Valley and appears in both single-variety wines and blends.',
+    wrongAnswerExplanations: {
+      'Pinot Noir': 'Pinot Noir does well in cooler parts of Napa, such as Carneros. Cabernet Sauvignon is more closely tied to the valley’s reputation.',
+      'Zinfandel': 'Zinfandel has a long history in California, including Napa, where Cabernet Sauvignon is the flagship red.',
+      'Malbec': 'Malbec can appear in Napa blends and is more widely associated with Argentina.'
+    }
   },
   {
-    "conceptId": "region:soave, italy",
-    "region": "Soave, Italy",
-    "association": "Garganega-led white wine",
-    "explanation": "Soave in Veneto is based primarily on Garganega.",
-    "subGroup": "italy"
+    conceptId: 'region:sonoma coast, california',
+    question: 'What helps Sonoma Coast vineyards stay cool enough for Pinot Noir and Chardonnay during California summers?',
+    correctAnswer: 'Fog and cool air from the Pacific',
+    explanation: 'Ocean fog and breezes moderate daytime temperatures and can slow ripening in coastal vineyards.',
+    wrongAnswerExplanations: {
+      'Hot, dry winds from inland valleys': 'Hot inland air raises temperatures. The coast gets cooler air from the ocean.',
+      'Frequent summer snow on the vineyard slopes': 'The coastal cooling comes from the Pacific’s influence during the growing season.',
+      'Warm ocean currents that heat the air at night': 'The ocean’s cool air and fog help moderate daytime heat.'
+    }
   },
   {
-    "conceptId": "region:verdicchio dei castelli di jesi, italy",
-    "region": "Verdicchio dei Castelli di Jesi, Italy",
-    "association": "White wine based on Verdicchio",
-    "explanation": "This Marche appellation is centered on the Verdicchio grape.",
-    "subGroup": "italy"
+    conceptId: 'region:willamette valley, oregon',
+    question: 'Which Oregon wine region built its reputation on Pinot Noir?',
+    correctAnswer: 'Willamette Valley',
+    explanation: 'Oregon’s Willamette Valley has a cool growing season and is particularly well known for Pinot Noir.',
+    wrongAnswerExplanations: {
+      'Napa Valley': 'Napa Valley is in California and is best known for Cabernet Sauvignon.',
+      'Finger Lakes': 'The Finger Lakes are in New York and are especially known for Riesling.',
+      'Columbia Valley': 'The Columbia Valley spans parts of Washington and Oregon and is better known for grapes such as Cabernet Sauvignon, Merlot, and Riesling.'
+    }
   },
   {
-    "conceptId": "region:etna rosso, italy",
-    "region": "Etna Rosso, Italy",
-    "association": "Nerello Mascalese-led volcanic red wine",
-    "explanation": "Etna Rosso from Sicily is led by Nerello Mascalese, often with Nerello Cappuccio.",
-    "subGroup": "italy"
+    conceptId: 'region:finger lakes, new york',
+    question: 'Why do growers plant Riesling near the deep lakes of New York’s Finger Lakes region?',
+    correctAnswer: 'The lakes buffer temperature swings around the vineyards',
+    explanation: 'The deep lakes store and release heat slowly, moderating temperatures at nearby vineyard sites.',
+    wrongAnswerExplanations: {
+      'The lakes freeze early and keep the vineyards cold all autumn': 'The deep lakes retain warmth through autumn and release it gradually.',
+      'The lakes bring saltwater fog inland from the Atlantic': 'The Finger Lakes are freshwater lakes. Their stored heat influences nearby vineyards.',
+      'The lakes make heat spikes more intense during ripening': 'Water changes temperature more slowly than land, which helps moderate heat near the shore.'
+    }
   },
   {
-    "conceptId": "region:taurasi, italy",
-    "region": "Taurasi, Italy",
-    "association": "Aglianico-based red wine",
-    "explanation": "Taurasi in Campania is made principally from Aglianico.",
-    "subGroup": "italy"
+    conceptId: 'region:niagara peninsula, canada',
+    question: 'Niagara winemakers press Icewine grapes while they’re frozen. What happens to most of the water in the grapes?',
+    correctAnswer: 'It stays behind as ice, making the juice more concentrated',
+    explanation: 'The ice remains in the press, leaving a small volume of juice rich in sugars, acids, and other dissolved compounds.',
+    wrongAnswerExplanations: {
+      'It melts first and dilutes the juice': 'Icewine grapes are pressed while still frozen, so much of the water stays behind.',
+      'It becomes part of the sugar in the juice': 'The juice is sweeter because water is separated as ice. Freezing creates no new sugar.',
+      'It passes through the press ahead of the sugar': 'The liquid that comes out is concentrated because much of the water is still frozen.'
+    }
   },
   {
-    "conceptId": "region:gavi, italy",
-    "region": "Gavi, Italy",
-    "association": "Cortese-based white wine",
-    "explanation": "Gavi in Piedmont is made from the Cortese grape.",
-    "subGroup": "italy"
+    conceptId: 'region:barossa valley, australia',
+    question: 'What style is Australia’s Barossa Valley especially known for?',
+    correctAnswer: 'Full-bodied, ripe Shiraz',
+    explanation: 'The warm Barossa Valley is known for rich Shiraz with ripe dark fruit, including wines from old vines.',
+    wrongAnswerExplanations: {
+      'Light-bodied Pinot Noir with tart red fruit': 'Cooler Australian regions such as Tasmania are more closely associated with Pinot Noir.',
+      'Lean, dry Riesling with lime notes': 'That style is particularly associated with Clare Valley and the cooler Eden Valley.',
+      'Light, dry Semillon that develops toast with age': 'That is a classic style of the Hunter Valley.'
+    }
   },
   {
-    "conceptId": "region:valpolicella, italy",
-    "region": "Valpolicella, Italy",
-    "association": "Corvina-led red blends",
-    "explanation": "Valpolicella wines from Veneto are commonly led by Corvina with other local grapes.",
-    "subGroup": "italy"
+    conceptId: 'region:tasmania, australia',
+    question: 'What does Tasmania’s cool climate help preserve in grapes grown for sparkling wine?',
+    correctAnswer: 'The bright acidity that keeps the finished wine fresh',
+    explanation: 'Acidity tends to fall as grapes ripen. Slow ripening in a cool climate helps grapes such as Chardonnay retain acidity for sparkling wine.',
+    wrongAnswerExplanations: {
+      'The high sugar needed for high-alcohol base wine': 'Sparkling producers generally seek moderate sugar in base grapes. Cool weather helps slow sugar accumulation.',
+      'The dark pigment needed for pale sparkling wine': 'Pale sparkling wine needs little pigment. Careful pressing can limit color extraction from dark grapes.',
+      'The strong tannins needed for a drying finish': 'Sharp tannins are generally undesirable in pale sparkling wine. Producers can limit extraction through gentle pressing.'
+    }
   },
   {
-    "conceptId": "region:franciacorta, italy",
-    "region": "Franciacorta, Italy",
-    "association": "Bottle-fermented sparkling wine made from Chardonnay, Pinot Nero, and Pinot Bianco",
-    "explanation": "Franciacorta is an Italian appellation for bottle-fermented sparkling wine.",
-    "subGroup": "italy"
+    conceptId: 'region:marlborough, new zealand',
+    question: 'A Marlborough white smells of passion fruit, lime, and cut grass. Which grape is the best fit?',
+    correctAnswer: 'Sauvignon Blanc',
+    explanation: 'Marlborough Sauvignon Blanc often combines tropical and citrus aromas with a green, herbal note and brisk acidity.',
+    wrongAnswerExplanations: {
+      'Chardonnay': 'Chardonnay can show citrus, but the combination of passion fruit and grassy aromas points to Sauvignon Blanc.',
+      'Pinot Gris': 'Pinot Gris often shows pear and stone fruit. Grassy aromas are more characteristic of Sauvignon Blanc.',
+      'Gewürztraminer': 'Gewürztraminer is more closely associated with lychee, rose, and spice.'
+    }
   },
   {
-    "conceptId": "region:rías baixas, spain",
-    "region": "Rías Baixas, Spain",
-    "association": "Crisp, aromatic Albariño white wine from a cool, rainy coastal climate",
-    "explanation": "Rías Baixas in Galicia is strongly associated with Albariño.",
-    "subGroup": "iberia"
+    conceptId: 'region:central otago, new zealand',
+    question: 'Why can grapes in New Zealand’s inland Central Otago vineyards ripen in sunny days and still retain freshness?',
+    correctAnswer: 'Temperatures fall sharply at night, slowing acid loss',
+    explanation: 'Central Otago’s inland valleys often have a marked day-to-night temperature swing. Cool nights can help ripening grapes retain acidity.',
+    wrongAnswerExplanations: {
+      'Warm nights speed up both ripening and acid retention': 'Warm nights tend to speed acid loss. Cooler nights help preserve freshness.',
+      'Acidity rises when vines receive more midday sun': 'Sun supports ripening, during which grape acidity generally declines.',
+      'Ocean fog blankets the inland vineyards every day': 'The region’s inland setting gives it more continental conditions. The day-to-night temperature swing matters here.'
+    }
   },
   {
-    "conceptId": "region:rueda, spain",
-    "region": "Rueda, Spain",
-    "association": "Verdejo-based white wine",
-    "explanation": "Rueda is a Spanish appellation best known for Verdejo.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:ribera del duero, spain",
-    "region": "Ribera del Duero, Spain",
-    "association": "Tempranillo-based red wine known locally as Tinto Fino",
-    "explanation": "Ribera del Duero is centered on Tempranillo, commonly called Tinto Fino or Tinta del País there.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:priorat, spain",
-    "region": "Priorat, Spain",
-    "association": "Powerful reds often blending Garnacha and Cariñena",
-    "explanation": "Priorat in Catalonia is known for concentrated reds based largely on Garnacha and Cariñena.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:vinho verde, portugal",
-    "region": "Vinho Verde, Portugal",
-    "association": "Zesty, low-alcohol, high-acid white wines—often with a light spritz—made from grapes such as Alvarinho and Loureiro",
-    "explanation": "Vinho Verde is known especially for light, fresh white wines with bright acidity.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:madeira, portugal",
-    "region": "Madeira, Portugal",
-    "association": "Fortified wine deliberately exposed to heat and oxygen",
-    "explanation": "Madeira's distinctive fortified wines undergo controlled heating and oxidative aging.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:dão, portugal",
-    "region": "Dão, Portugal",
-    "association": "Structured reds often featuring Touriga Nacional",
-    "explanation": "The Dão region makes distinctive reds from Portuguese varieties including Touriga Nacional.",
-    "subGroup": "iberia"
-  },
-  {
-    "conceptId": "region:rheingau, germany",
-    "region": "Rheingau, Germany",
-    "association": "Structured, ageworthy Riesling from south-facing riverbanks centered around historic abbey estates",
-    "explanation": "The Rheingau is a classic German Riesling region.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:wachau, austria",
-    "region": "Wachau, Austria",
-    "association": "Dry, peppery Grüner Veltliner and mineral Riesling grown on steep stone river terraces",
-    "explanation": "The Wachau is known for dry Grüner Veltliner and Riesling.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:burgenland, austria",
-    "region": "Burgenland, Austria",
-    "association": "Blaufränkisch reds and notable sweet wines",
-    "explanation": "Burgenland is important for Blaufränkisch and for sweet wines around Lake Neusiedl.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:tokaj, hungary",
-    "region": "Tokaj, Hungary",
-    "association": "Furmint-led wines including botrytized Tokaji Aszú",
-    "explanation": "Tokaj is famed for Furmint-based wines and the historic sweet style Tokaji Aszú.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:santorini, greece",
-    "region": "Santorini, Greece",
-    "association": "High-acid Assyrtiko from volcanic soils",
-    "explanation": "Santorini is closely associated with Assyrtiko trained in low basket-shaped vines.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:nemea, greece",
-    "region": "Nemea, Greece",
-    "association": "Agiorgitiko-based red wine",
-    "explanation": "Nemea in the Peloponnese is the leading appellation for Agiorgitiko.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:naoussa, greece",
-    "region": "Naoussa, Greece",
-    "association": "Xinomavro-based red wine",
-    "explanation": "Naoussa in northern Greece is centered on Xinomavro.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:napa valley, california",
-    "region": "Napa Valley, California",
-    "association": "Cabernet Sauvignon as a flagship red grape",
-    "explanation": "Napa Valley is globally recognized for Cabernet Sauvignon, alongside many other styles.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:sonoma coast, california",
-    "region": "Sonoma Coast, California",
-    "association": "Cool-climate Pinot Noir and Chardonnay",
-    "explanation": "The Sonoma Coast appellation is particularly associated with cool-climate Pinot Noir and Chardonnay.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:willamette valley, oregon",
-    "region": "Willamette Valley, Oregon",
-    "association": "Pinot Noir as the signature red grape",
-    "explanation": "Oregon's Willamette Valley is best known for Pinot Noir.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:walla walla valley, washington and oregon",
-    "region": "Walla Walla Valley, Washington and Oregon",
-    "association": "Cabernet Sauvignon and Syrah among its leading reds",
-    "explanation": "Walla Walla Valley spans Washington and Oregon and is known for several red grapes, including Cabernet Sauvignon and Syrah.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:finger lakes, new york",
-    "region": "Finger Lakes, New York",
-    "association": "Cool-climate Riesling",
-    "explanation": "New York's Finger Lakes region is especially noted for Riesling.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:salta, argentina",
-    "region": "Salta, Argentina",
-    "association": "High-altitude Torrontés and red wines",
-    "explanation": "Salta, especially the Calchaquí Valleys, is known for high vineyards and aromatic Torrontés.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:colchagua valley, chile",
-    "region": "Colchagua Valley, Chile",
-    "association": "Carménère and other warm-climate reds",
-    "explanation": "Colchagua is especially associated with Chilean red varieties including Carménère.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:niagara peninsula, canada",
-    "region": "Niagara Peninsula, Canada",
-    "association": "Icewine and cool-climate table wines",
-    "explanation": "Ontario's Niagara Peninsula is renowned for icewine and also produces diverse still and sparkling wines.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:okanagan valley, canada",
-    "region": "Okanagan Valley, Canada",
-    "association": "Dry, sunny vineyards supporting many cool-climate varieties",
-    "explanation": "British Columbia's Okanagan Valley combines northern latitude with a dry interior climate.",
-    "subGroup": "north-america"
-  },
-  {
-    "conceptId": "region:barossa valley, australia",
-    "region": "Barossa Valley, Australia",
-    "association": "Rich Shiraz as a signature style",
-    "explanation": "South Australia's Barossa Valley is famous for Shiraz, including wines from old vines.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:clare valley, australia",
-    "region": "Clare Valley, Australia",
-    "association": "Dry Riesling with high acidity",
-    "explanation": "Clare Valley is one of Australia's classic regions for dry Riesling.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:hunter valley, australia",
-    "region": "Hunter Valley, Australia",
-    "association": "Ageworthy dry Semillon",
-    "explanation": "Hunter Valley Semillon is noted for developing complexity with bottle age despite modest alcohol.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:margaret river, australia",
-    "region": "Margaret River, Australia",
-    "association": "Cabernet Sauvignon and Chardonnay",
-    "explanation": "Western Australia's Margaret River is highly regarded for Cabernet Sauvignon and Chardonnay.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:coonawarra, australia",
-    "region": "Coonawarra, Australia",
-    "association": "Cabernet Sauvignon on terra rossa soils",
-    "explanation": "Coonawarra is known for Cabernet Sauvignon and its strip of terra rossa soil over limestone.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:tasmania, australia",
-    "region": "Tasmania, Australia",
-    "association": "Cool-climate sparkling wine, Pinot Noir, and Chardonnay",
-    "explanation": "Tasmania's cool climate suits sparkling wine and varieties such as Pinot Noir and Chardonnay.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:marlborough, new zealand",
-    "region": "Marlborough, New Zealand",
-    "association": "Sauvignon Blanc as the signature export style",
-    "explanation": "Marlborough established New Zealand's global reputation for pungent Sauvignon Blanc.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:central otago, new zealand",
-    "region": "Central Otago, New Zealand",
-    "association": "Vibrant Pinot Noir from high-elevation, continental valleys in the Southern Hemisphere",
-    "explanation": "Central Otago is the world's southernmost major wine region and is best known for Pinot Noir.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:hawke's bay, new zealand",
-    "region": "Hawke's Bay, New Zealand",
-    "association": "Syrah and Bordeaux-style red blends",
-    "explanation": "Hawke's Bay is one of New Zealand's warmest major regions and is known for Syrah and Bordeaux varieties.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:stellenbosch, south africa",
-    "region": "Stellenbosch, South Africa",
-    "association": "Cabernet Sauvignon and Chenin Blanc among leading grapes",
-    "explanation": "Stellenbosch is a leading South African region for structured reds and diverse whites.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:swartland, south africa",
-    "region": "Swartland, South Africa",
-    "association": "Chenin Blanc and Rhône varieties from dry-farmed sites",
-    "explanation": "Swartland is known for old-vine Chenin Blanc and Mediterranean varieties.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:constantia, south africa",
-    "region": "Constantia, South Africa",
-    "association": "Historic sweet wine made from Muscat",
-    "explanation": "Constantia's historic sweet wines are associated with Muscat, particularly Muscat de Frontignan.",
-    "subGroup": "southern-hemisphere"
-  },
-  {
-    "conceptId": "region:kakheti, georgia",
-    "region": "Kakheti, Georgia",
-    "association": "Traditional qvevri winemaking",
-    "explanation": "Kakheti is Georgia's largest wine region and a center of traditional qvevri wine production.",
-    "subGroup": "ancient-and-emerging"
-  },
-  {
-    "conceptId": "region:yamanashi, japan",
-    "region": "Yamanashi, Japan",
-    "association": "Koshu as a signature white grape",
-    "explanation": "Yamanashi is Japan's leading wine prefecture and is closely associated with Koshu.",
-    "subGroup": "ancient-and-emerging"
-  },
-  {
-    "conceptId": "region:ningxia, china",
-    "region": "Ningxia, China",
-    "association": "Structured Cabernet Sauvignon and Bordeaux-style blends from irrigated high-desert foothills where vines are buried for winter protection",
-    "explanation": "Ningxia has emerged as a major Chinese fine-wine region along the Helan Mountain foothills.",
-    "subGroup": "ancient-and-emerging"
-  },
-  {
-    "conceptId": "region:bekaa valley, lebanon",
-    "region": "Bekaa Valley, Lebanon",
-    "association": "Historic red blends and white wines from a high-elevation eastern Mediterranean valley",
-    "explanation": "The Bekaa Valley is the historic center of Lebanese wine production.",
-    "subGroup": "ancient-and-emerging"
-  },
-  {
-    "conceptId": "region:savoie, france",
-    "region": "Savoie, France",
-    "association": "Light, high-acid whites made from Jacquère, Altesse, and other local grapes",
-    "explanation": "Savoie in the French Alps is known for fresh white wines from local grapes including Jacquère.",
-    "subGroup": "france"
-  },
-  {
-    "conceptId": "region:ahr, germany",
-    "region": "Ahr, Germany",
-    "association": "Pinot Noir, locally called Spätburgunder",
-    "explanation": "The small, northerly Ahr region is unusually focused on Spätburgunder.",
-    "subGroup": "central-europe"
-  },
-  {
-    "conceptId": "region:canary islands, spain",
-    "region": "Canary Islands, Spain",
-    "association": "Volcanic island wines from ungrafted vines",
-    "explanation": "The Canary Islands are known for volcanic soils, distinctive local grapes, and many own-rooted vines.",
-    "subGroup": "iberia"
+    conceptId: 'region:stellenbosch, south africa',
+    question: 'A Stellenbosch red is labeled a Bordeaux-style blend. Which two grapes are most likely to be in it?',
+    correctAnswer: 'Cabernet Sauvignon and Merlot',
+    explanation: 'Stellenbosch is known for Cabernet Sauvignon and blends made with Bordeaux varieties such as Merlot.',
+    wrongAnswerExplanations: {
+      'Grenache and Mourvèdre': 'These are classic blending grapes from the southern Rhône.',
+      'Sangiovese and Canaiolo': 'These are traditional partners in Tuscany’s Chianti.',
+      'Tempranillo and Graciano': 'These are classic blending grapes in Spain’s Rioja.'
+    }
   }
 ];
 
@@ -771,7 +561,7 @@ const hashText = (value) => {
   return hash >>> 0;
 };
 
-const chooseComparableDistractors = (items, item, answerKey) =>
+const chooseComparableDistractors = (items, item) =>
   items
     .filter((candidate) =>
       candidate.conceptId !== item.conceptId
@@ -794,85 +584,11 @@ const placeAnswer = (correctAnswer, wrongAnswers, conceptId) => {
 const capitalizeFirst = (str) =>
   str ? str.charAt(0).toUpperCase() + str.slice(1) : str;
 
-const COMMON_ASSOCIATION_STARTS = new Set([
-  'Ageworthy',
-  'Alpine',
-  'Bottle-fermented',
-  'Cool-climate',
-  'Crisp',
-  'Dry',
-  'Fortified',
-  'Fresh',
-  'High-acid',
-  'High-altitude',
-  'Historic',
-  'Icewine',
-  'Light',
-  'Powerful',
-  'Rich',
-  'Still',
-  'Structured',
-  'Traditional-method',
-  'Traditional',
-  'Vibrant',
-  'Volcanic',
-  'White',
-  'Zesty'
-]);
-
-const formatInlineAssociation = (association) => {
-  const firstWord = association.match(/^[\p{L}-]+/u)?.[0];
-  return COMMON_ASSOCIATION_STARTS.has(firstWord)
-    ? `${association[0].toLocaleLowerCase()}${association.slice(1)}`
-    : association;
-};
-
-const REGION_PROMPTS = {
-  'Verdicchio dei Castelli di Jesi, Italy':
-    'Which Italian appellation is known for crisp Adriatic white wines with citrus, fennel, and a subtle almond note?',
-  'Bekaa Valley, Lebanon':
-    'Which historic Middle Eastern wine valley—home to ancient Roman temple ruins at Baalbek and renowned estates such as Château Musar—sits at high elevation near the Mediterranean coast?',
-  'Savoie, France':
-    'Which region is known for light, high-acid whites made from Jacquère, Altesse, and other local grapes?'
-};
-
-const SPECIAL_REGION_WRONG_ANSWERS = {
-  'Verdicchio dei Castelli di Jesi, Italy': [
-    'Brunello di Montalcino, Italy',
-    'Franciacorta, Italy',
-    'Etna Rosso, Italy'
-  ]
-};
-
-const regionQuestions = REGION_FACTS.map((item) => {
-  const specialRegions = SPECIAL_REGION_WRONG_ANSWERS[item.region];
-  const distractors = specialRegions
-    ? specialRegions.map((region) =>
-      REGION_FACTS.find((candidate) => candidate.region === region)
-    )
-    : chooseComparableDistractors(REGION_FACTS, item, 'region');
-  const wrongAnswerExplanations = Object.fromEntries(
-    distractors.map((candidate) => [
-      candidate.region,
-      `${candidate.region} is instead associated with ${formatInlineAssociation(candidate.association)}.`
-    ])
-  );
-
-  return {
-    conceptId: item.conceptId,
-    category: 'world-wine-regions',
-    question: REGION_PROMPTS[item.region]
-      || `A wine traveler is looking for ${formatInlineAssociation(item.association)}. Which region should be on the itinerary?`,
-    options: placeAnswer(
-      item.region,
-      distractors.map((candidate) => candidate.region),
-      item.conceptId
-    ),
-    correctAnswer: item.region,
-    explanation: item.explanation,
-    wrongAnswerExplanations
-  };
-});
+const regionQuestions = REGION_QUESTIONS.map((item) => ({
+  ...item,
+  category: 'world-wine-regions',
+  options: placeAnswer(item.correctAnswer, Object.keys(item.wrongAnswerExplanations), item.conceptId)
+}));
 
 const termPromptLead = {
   'cellar-production': 'A cellar note describes',
@@ -946,8 +662,7 @@ const termQuestions = TERM_FACTS.map((item) => {
     ? []
     : chooseComparableDistractors(
       [...TERM_FACTS, ...TERM_DISTRACTOR_FACTS],
-      item,
-      'term'
+      item
     );
   const wrongAnswers = special
     ? special.wrongAnswers

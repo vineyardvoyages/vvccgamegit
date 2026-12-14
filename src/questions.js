@@ -1566,23 +1566,6 @@ const BASE_WINE_QUESTIONS = [
     "category": "world-wine-regions"
   },
   {
-    "question": "Which region in Uruguay is considered a promising emerging area, known for coastal influence and Bodega Garzón?",
-    "options": [
-      "Mendoza",
-      "Maldonado",
-      "Canelones",
-      "Colchagua"
-    ],
-    "correctAnswer": "Maldonado",
-    "explanation": "Maldonado, specifically the Garzón area, features thin soils and ocean breezes that produce high-quality, mineral-driven wines.",
-    "wrongAnswerExplanations": {
-      "Mendoza": "This is the primary wine region of Argentina.",
-      "Canelones": "This is Uruguay's largest wine region, but more inland and traditional than Maldonado.",
-      "Colchagua": "A famous valley located in Chile."
-    },
-    "category": "world-wine-regions"
-  },
-  {
     "question": "Compared to French Tannat, Uruguayan Tannat is generally described as being...",
     "options": [
       "More acidic and harsher",
@@ -1647,23 +1630,6 @@ const BASE_WINE_QUESTIONS = [
       "Cabernet and Merlot": "These prefer the warmer Maipo or Colchagua Valleys.",
       "Syrah and Malbec": "These generally require more heat than the Casablanca Valley offers.",
       "Zinfandel and Petite Sirah": "These are California specialties, rarely found in Casablanca."
-    },
-    "category": "world-wine-regions"
-  },
-  {
-    "question": "Which Chilean wine region is often called the 'Bordeaux of South America' due to its Cabernet Sauvignon?",
-    "options": [
-      "Maipo Valley",
-      "Limarí Valley",
-      "Bio-Bio Valley",
-      "Atacama Desert"
-    ],
-    "correctAnswer": "Maipo Valley",
-    "explanation": "Maipo is the historic heart of Chilean wine, where the country's most iconic and expensive Cabernet Sauvignons are produced.",
-    "wrongAnswerExplanations": {
-      "Limarí Valley": "Known for mineral-driven Chardonnays from limestone-rich soils.",
-      "Bio-Bio Valley": "A very cool, southern region known for Pinot Noir and Riesling.",
-      "Atacama Desert": "One of the driest places on earth; only very experimental viticulture happens here."
     },
     "category": "world-wine-regions"
   },
@@ -1819,23 +1785,6 @@ const BASE_WINE_QUESTIONS = [
       "Syrah": "Common in the Rhône Valley, it can struggle with Loudoun's winter freezes."
     },
     "category": "virginia-and-local-terroir"
-  },
-  {
-    "question": "Toulouse is the capital of the Occitanie region. Which nearby wine area is famous for the Negrette grape, which produces unique violet-scented reds?",
-    "options": [
-      "Fronton",
-      "Madiran",
-      "Gaillac",
-      "Bordeaux"
-    ],
-    "correctAnswer": "Fronton",
-    "explanation": "Fronton is a distinctive AOC located just north of Toulouse, where Negrette must make up at least 40% of the blend.",
-    "wrongAnswerExplanations": {
-      "Madiran": "Famous for the Tannat grape, further west toward the Pyrenees.",
-      "Gaillac": "Known for indigenous varietals like Braucol and Loin de l'Oeil.",
-      "Bordeaux": "While nearby, it relies on Cabernet, Merlot, and Petit Verdot, not Negrette."
-    },
-    "category": "world-wine-regions"
   },
   {
     "question": "In 1787, which future US President visited Bordeaux and Southwest France, meticulously cataloging renowned vineyards that influenced Virginia wine history?",

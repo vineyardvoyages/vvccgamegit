@@ -18,6 +18,7 @@ import {
   shuffleArray
 } from './gameLogic';
 import { WINE_QUIZ_QUESTIONS } from './questions';
+import { ADDITIONAL_WINE_QUESTIONS } from './additionalQuestions';
 
 const originalCrypto = globalThis.crypto;
 let randomSeed = 1;
@@ -60,10 +61,10 @@ describe('random question selection', () => {
       .toBe(true);
   });
 
-  test('loads 248 unique, fully explained questions after the QA cleanup', () => {
-    expect(WINE_QUIZ_QUESTIONS).toHaveLength(248);
+  test('loads 205 unique, fully explained questions after the QA cleanup', () => {
+    expect(WINE_QUIZ_QUESTIONS).toHaveLength(205);
     expect(WINE_QUIZ_QUESTIONS.every(isPlayableQuestion)).toBe(true);
-    expect(new Set(WINE_QUIZ_QUESTIONS.map(questionId)).size).toBe(248);
+    expect(new Set(WINE_QUIZ_QUESTIONS.map(questionId)).size).toBe(205);
     expect(WINE_QUIZ_QUESTIONS.every(question => question.category !== 'uncategorized')).toBe(true);
     expect(WINE_QUIZ_QUESTIONS.every(question => (
       question.options.length === 4 && new Set(question.options).size === 4
@@ -127,9 +128,8 @@ describe('random question selection', () => {
       expect(byPrompt(prompt)?.category).toBe('tasting-and-service');
     });
 
-    const generated = WINE_QUIZ_QUESTIONS.slice(152);
+    const generated = ADDITIONAL_WINE_QUESTIONS;
     const generatedText = JSON.stringify(generated);
-    expect(generatedText).not.toMatch(/looking for (chenin blanc|melon de bourgogne|tokaji aszú|rhône|helan mountains)/);
     expect(generatedText).not.toMatch(/is managing (adding|reducing|deliberately)/);
     expect(generatedText).not.toMatch(/Mount Lebanon|Anti-Lebanon/);
 
@@ -167,6 +167,17 @@ describe('random question selection', () => {
       'magnum',
       'split (piccolo)'
     ]);
+  });
+
+  test('includes approachable region questions and removes obscure geography prompts', () => {
+    const prompts = WINE_QUIZ_QUESTIONS.map(question => question.question).join('\n');
+    expect(prompts).not.toMatch(/wine traveler|on the itinerary/i);
+
+    const answers = WINE_QUIZ_QUESTIONS.map(question => question.correctAnswer);
+    expect(answers).not.toContain('Fronton');
+    expect(answers).not.toContain('Savoie, France');
+    expect(answers).not.toContain('Muscadet Sèvre et Maine, France');
+    expect(answers).toContain('Willamette Valley');
   });
 
   test('keeps 11 consecutive games free of question repeats', () => {
