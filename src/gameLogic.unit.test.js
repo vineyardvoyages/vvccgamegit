@@ -61,10 +61,10 @@ describe('random question selection', () => {
       .toBe(true);
   });
 
-  test('loads 205 unique, fully explained questions after the QA cleanup', () => {
-    expect(WINE_QUIZ_QUESTIONS).toHaveLength(205);
+  test('loads 230 unique, fully explained questions after the QA cleanup', () => {
+    expect(WINE_QUIZ_QUESTIONS).toHaveLength(230);
     expect(WINE_QUIZ_QUESTIONS.every(isPlayableQuestion)).toBe(true);
-    expect(new Set(WINE_QUIZ_QUESTIONS.map(questionId)).size).toBe(205);
+    expect(new Set(WINE_QUIZ_QUESTIONS.map(questionId)).size).toBe(230);
     expect(WINE_QUIZ_QUESTIONS.every(question => question.category !== 'uncategorized')).toBe(true);
     expect(WINE_QUIZ_QUESTIONS.every(question => (
       question.options.length === 4 && new Set(question.options).size === 4
@@ -85,7 +85,7 @@ describe('random question selection', () => {
     expect(serializedBank).not.toMatch(/superlativ/i);
   });
 
-  test('keeps audited concepts, categories, and generated distractors distinct', () => {
+  test('keeps audited concepts, categories, and distractors distinct', () => {
     const byPrompt = prompt => WINE_QUIZ_QUESTIONS.find(
       question => question.question === prompt
     );
@@ -93,8 +93,8 @@ describe('random question selection', () => {
       question => question.correctAnswer === answer
     );
 
-    expect(questionsWithAnswer('Thomas Jefferson')).toHaveLength(2);
-    expect(questionsWithAnswer('Petit Verdot')).toHaveLength(2);
+    expect(questionsWithAnswer('Thomas Jefferson')).toHaveLength(1);
+    expect(questionsWithAnswer('Petit Verdot')).toHaveLength(1);
     expect(byPrompt("Which fortified wine is produced in northern Portugal's Douro Valley?"))
       .toBeDefined();
     expect(byPrompt('The Douro Valley in Portugal is most famous for being the birthplace of which fortified wine?'))
@@ -106,14 +106,14 @@ describe('random question selection', () => {
       'Which white grape is typically used to make dry, aromatic wines in the Loire Valley, France?',
       'Which region is known for producing high-quality Riesling wines?',
       'Uruguay’s wine regions are heavily influenced by their proximity to which body of water?',
-      "While Malbec is the king of red grapes in Argentina, which unique white grape is considered its aromatic white 'queen'?",
-      'Blanquette de Limoux is traditionally cited as an early recorded sparkling wine. What year appears in that historic claim?'
+      "Argentina is well known for Malbec. Which white grape is the country’s distinctive floral and aromatic specialty?"
     ].forEach(prompt => {
       expect(byPrompt(prompt)?.category).toBe('world-wine-regions');
     });
 
     [
-      'What is the term for the process of allowing wine to age in the bottle before release?',
+      'A young red smells of fresh cherries. After years in a well-stored bottle, which change is most typical of a mature red?',
+      'A sparkling-wine producer uses a large sealed tank for the second fermentation. Why are bubbles still present when the wine reaches the bottle?',
       "What is a 'blend' in winemaking?",
       "What does the winemaking term 'sur lie' mean?",
       'What is a cooper?'
@@ -122,8 +122,8 @@ describe('random question selection', () => {
     });
 
     [
-      'What is the ideal temperature range for storing most wines long-term?',
-      'Which type of wine is typically served very chilled, often as a dessert wine?'
+      'Which steady temperature is closest to a good target for long-term wine storage?',
+      'Four wines are about to be served. Which is normally poured the coldest?'
     ].forEach(prompt => {
       expect(byPrompt(prompt)?.category).toBe('tasting-and-service');
     });
@@ -133,40 +133,22 @@ describe('random question selection', () => {
     expect(generatedText).not.toMatch(/is managing (adding|reducing|deliberately)/);
     expect(generatedText).not.toMatch(/Mount Lebanon|Anti-Lebanon/);
 
-    const sparklingProduction = new Set([
-      'tirage', 'autolysis', 'traditional method', 'pétillant naturel',
-      'riddling', 'disgorgement', 'dosage', 'tank method (Charmat)'
-    ]);
-    const sparklingSweetness = new Set([
-      'Brut Nature (Zero Dosage)', 'Extra Brut', 'Brut', 'Extra Dry',
-      'Demi-Sec', 'Doux'
-    ]);
-    const tastingFormats = new Set([
-      'blind tasting', 'horizontal tasting', 'vertical tasting',
-      'double-blind tasting'
-    ]);
+    expect(questionsWithAnswer('Syrah')).toHaveLength(1);
+    expect(questionsWithAnswer('Norton')).toHaveLength(1);
 
-    generated.forEach(question => {
-      if (sparklingProduction.has(question.correctAnswer)) {
-        expect(question.options.every(option => sparklingProduction.has(option)))
-          .toBe(true);
-      }
-      if (sparklingSweetness.has(question.correctAnswer)) {
-        expect(question.options.every(option => sparklingSweetness.has(option)))
-          .toBe(true);
-      }
-      if (tastingFormats.has(question.correctAnswer)) {
-        expect(question.options.every(option => tastingFormats.has(option)))
-          .toBe(true);
-      }
-    });
+    const blind = questionsWithAnswer('Single-blind tasting')[0];
+    expect(blind.question).toMatch(/host knows the identity/);
+    expect(blind.options).toContain('Double-blind tasting');
 
-    expect(questionsWithAnswer('magnum')[0].options).toEqual([
-      'demi (half-bottle)',
-      'jeroboam (double magnum)',
-      'magnum',
-      'split (piccolo)'
-    ]);
+    const appellation = questionsWithAnswer('Appellation')[0];
+    expect(appellation.options).toEqual(['Appellation', 'Vintage', 'Cuvée', 'Reserve']);
+
+    const sparkling = questionsWithAnswer('Extra Dry');
+    expect(sparkling).toHaveLength(1);
+    expect(sparkling[0].options).toEqual(['Brut Nature', 'Extra Brut', 'Dry (Sec)', 'Extra Dry']);
+    expect(sparkling[0].wrongAnswerExplanations['Dry (Sec)']).toMatch(/sweeter still/);
+
+    expect(questionsWithAnswer('Magnum')[0].options).toEqual(['Half-bottle', 'Jeroboam', 'Magnum', 'Split']);
   });
 
   test('includes approachable region questions and removes obscure geography prompts', () => {

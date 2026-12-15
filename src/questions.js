@@ -87,19 +87,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "tasting-and-service"
   },
   {
-    "question": "What is the process of aging wine in oak barrels called?",
+    "question": "The same wine ages for six months in a small oak barrel and in a large oak cask. Why can the smaller barrel impart more oak flavor?",
     "options": [
-      "Fermentation",
-      "Malolactic fermentation",
-      "Oaking",
-      "Racking"
+      "It keeps the wine colder throughout the aging period",
+      "It gives each liter more contact with the wood",
+      "It holds more wine in contact with the same amount of wood",
+      "It maintains a higher pressure against the wood"
     ],
-    "correctAnswer": "Oaking",
-    "explanation": "Oaking is the term for aging wine in oak barrels, which can impart flavors like vanilla, spice, and toast.",
+    "correctAnswer": "It gives each liter more contact with the wood",
+    "explanation": "With similar wood and toast, a smaller barrel gives each liter of wine more wood surface to contact. That can increase flavor extraction.",
     "wrongAnswerExplanations": {
-      "Fermentation": "Fermentation is the conversion of sugar to alcohol, not the aging process.",
-      "Malolactic fermentation": "This is a secondary fermentation that converts malic acid to lactic acid.",
-      "Racking": "Racking is the process of transferring wine from one container to another to separate it from sediment."
+      "It keeps the wine colder throughout the aging period": "Barrel size does not automatically change cellar temperature.",
+      "It holds more wine in contact with the same amount of wood": "The large cask holds more wine relative to its wood surface.",
+      "It maintains a higher pressure against the wood": "A smaller barrel increases the wood surface per liter. Its size alone does not raise the pressure against the wood."
     },
     "category": "wine-language-and-production"
   },
@@ -163,7 +163,7 @@ const BASE_WINE_QUESTIONS = [
       "Alcohol content"
     ],
     "correctAnswer": "Bitterness and astringency",
-    "explanation": "Tannins are naturally occurring compounds found in grape skins, seeds, and stems, contributing to a wine's bitterness, astringency, and structure.",
+    "explanation": "Tannins are compounds that can make your mouth feel dry or grippy. They can also contribute bitterness and structure.",
     "wrongAnswerExplanations": {
       "Sweetness": "Sweetness in wine comes from residual sugar, not tannins.",
       "Acidity": "Acidity provides tartness and freshness, which is different from the dry, bitter sensation of tannins.",
@@ -393,21 +393,21 @@ const BASE_WINE_QUESTIONS = [
     "category": "grapes-and-wine-styles"
   },
   {
-    "question": "Which of these is a common characteristic of an oaked Chardonnay?",
+    "question": "Two Chardonnays aged in the same kind of barrel smell equally toasty, but only one smells strongly buttery. Which cellar difference best explains that?",
     "options": [
-      "Light and crisp",
-      "Notes of butter, vanilla, and toast",
-      "High acidity and citrus",
-      "Sweet and fruity"
+      "A longer period of bottle storage",
+      "A shorter soak on the grape skins",
+      "More diacetyl from malolactic fermentation",
+      "More sugar left after alcoholic fermentation"
     ],
-    "correctAnswer": "Notes of butter, vanilla, and toast",
-    "explanation": "Aging Chardonnay in oak barrels imparts flavors and aromas of butter, vanilla, and toast.",
+    "correctAnswer": "More diacetyl from malolactic fermentation",
+    "explanation": "Malolactic fermentation can produce diacetyl, a compound with a buttery aroma. The similar toast notes can come from the oak in both wines.",
     "wrongAnswerExplanations": {
-      "Light and crisp": "Oak aging typically makes Chardonnay fuller-bodied and richer, not light and crisp.",
-      "High acidity and citrus": "While Chardonnay can have good acidity, oaking tends to soften it and add richer flavors.",
-      "Sweet and fruity": "Oaked Chardonnay is usually dry with complex flavors rather than simply sweet and fruity."
+      "A longer period of bottle storage": "Bottle age can bring developed aromas, but it does not account as directly for a strong buttery note.",
+      "A shorter soak on the grape skins": "Skin contact affects extraction from the grapes. It is not the usual source of buttery diacetyl.",
+      "More sugar left after alcoholic fermentation": "Residual sugar can taste sweet, but does not create a buttery aroma."
     },
-    "category": "tasting-and-service"
+    "category": "wine-language-and-production"
   },
   {
     "question": "What is the purpose of decanting wine?",
@@ -435,7 +435,7 @@ const BASE_WINE_QUESTIONS = [
       "Soave"
     ],
     "correctAnswer": "Barolo",
-    "explanation": "Barolo is a highly esteemed red wine from Piedmont, Italy, known for its powerful tannins and aging potential, made from Nebbiolo grapes.",
+    "explanation": "Barolo is made from Nebbiolo in Italy’s Piedmont region.",
     "wrongAnswerExplanations": {
       "Chianti": "Chianti is from Tuscany and made primarily from Sangiovese, not Nebbiolo.",
       "Prosecco": "Prosecco is a sparkling wine made from Glera grapes, not Nebbiolo.",
@@ -529,19 +529,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "wine-language-and-production"
   },
   {
-    "question": "Which grape is known for producing full-bodied, often spicy red wines in the Rhône Valley, France?",
+    "question": "A southern Rhône red blend lists Grenache, Syrah, and Mourvèdre. What can the winemaker do if one lot tastes much firmer than the other two?",
     "options": [
-      "Gamay",
-      "Pinot Noir",
-      "Syrah",
-      "Merlot"
+      "Harvest all three grapes later the following year",
+      "Age only the softest lot in new barrels",
+      "Test smaller proportions of the firmer lot",
+      "Add more of the firmer lot to soften the blend"
     ],
-    "correctAnswer": "Syrah",
-    "explanation": "Syrah or Shiraz is the dominant red grape in the Northern Rhône, producing powerful, peppery, and dark-fruited wines.",
+    "correctAnswer": "Test smaller proportions of the firmer lot",
+    "explanation": "Tasting trial blends allows the winemaker to use less of the firmer lot and build the desired balance.",
     "wrongAnswerExplanations": {
-      "Gamay": "Gamay produces light, fruity wines in Beaujolais, not the full-bodied spicy wines of the Rhône.",
-      "Pinot Noir": "Pinot Noir creates elegant, light-bodied wines in Burgundy, not the powerful Rhône reds.",
-      "Merlot": "Merlot is associated with Bordeaux and produces softer wines, not the spicy Rhône style."
+      "Harvest all three grapes later the following year": "Next year’s picking decisions cannot change this year’s lots.",
+      "Age only the softest lot in new barrels": "New wood may add structure. It does not give direct control over today’s blend proportions.",
+      "Add more of the firmer lot to soften the blend": "Increasing the firmest lot is likely to increase its influence."
     },
     "category": "world-wine-regions"
   },
@@ -614,19 +614,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "tasting-and-service"
   },
   {
-    "question": "What is the term for the process of allowing wine to age in the bottle before release?",
+    "question": "A young red smells of fresh cherries. After years in a well-stored bottle, which change is most typical of a mature red?",
     "options": [
-      "Malolactic fermentation",
-      "Racking",
-      "Bottle aging",
-      "Fining"
+      "The wine develops a stronger green-grape aroma",
+      "The wine gains additional fresh vanilla from oak",
+      "The wine takes on a persistent spritz",
+      "The wine develops dried-fruit or earthy aromas"
     ],
-    "correctAnswer": "Bottle aging",
-    "explanation": "Bottle aging allows wine to develop more complex flavors and aromas over time.",
+    "correctAnswer": "The wine develops dried-fruit or earthy aromas",
+    "explanation": "As a red wine matures, fresh fruit often becomes less prominent and earthy, dried-fruit, or savory aromas may develop.",
     "wrongAnswerExplanations": {
-      "Malolactic fermentation": "This is a secondary fermentation process that converts malic acid to lactic acid.",
-      "Racking": "Racking is transferring wine from one container to another to separate it from sediment.",
-      "Fining": "Fining is adding agents to clarify wine by removing particles and impurities."
+      "The wine develops a stronger green-grape aroma": "Fresh-grape aromas are more typical of youth.",
+      "The wine gains additional fresh vanilla from oak": "Wood can contribute vanilla before bottling. The sealed bottle has no wood to supply more.",
+      "The wine takes on a persistent spritz": "Bottle age in a sound still wine does not ordinarily add fizz."
     },
     "category": "wine-language-and-production"
   },
@@ -733,21 +733,21 @@ const BASE_WINE_QUESTIONS = [
     "category": "grapes-and-wine-styles"
   },
   {
-    "question": "Which of these is a common aroma found in Sauvignon Blanc?",
+    "question": "Which aroma can develop naturally in some bottle-aged Rieslings alongside their fruit notes?",
     "options": [
-      "Black cherry",
-      "Vanilla",
-      "Grass or gooseberry",
-      "Chocolate"
+      "A hint of kerosene",
+      "Freshly cracked black pepper",
+      "Toasted coconut",
+      "Fresh-cut green grass"
     ],
-    "correctAnswer": "Grass or gooseberry",
-    "explanation": "Sauvignon Blanc is often characterized by its herbaceous notes, including grass, bell pepper, and gooseberry.",
+    "correctAnswer": "A hint of kerosene",
+    "explanation": "Some Rieslings develop a petrol or kerosene note as they age. A grape-derived compound can cause it.",
     "wrongAnswerExplanations": {
-      "Black cherry": "Black cherry is typically associated with red wines like Cabernet Sauvignon or Merlot.",
-      "Vanilla": "Vanilla comes from oak aging and isn't characteristic of typical Sauvignon Blanc.",
-      "Chocolate": "Chocolate notes are found in red wines, particularly those with oak aging or certain varietals."
+      "Freshly cracked black pepper": "Black pepper is particularly associated with some Syrahs.",
+      "Toasted coconut": "Coconut can come from oak aging. Aged Riesling’s distinctive aroma in this comparison comes from the grape.",
+      "Fresh-cut green grass": "Green grass is more typical of a young, herbaceous white."
     },
-    "category": "tasting-and-service"
+    "category": "grapes-and-wine-styles"
   },
   {
     "question": "What is the name of the sweet wine made from grapes frozen on the vine?",
@@ -767,21 +767,21 @@ const BASE_WINE_QUESTIONS = [
     "category": "grapes-and-wine-styles"
   },
   {
-    "question": "Which red grape is a key component of 'Super Tuscan' wines?",
+    "question": "Two red wines are called Super Tuscans. One is mostly Sangiovese and the other is mostly Cabernet Sauvignon. How can both fit the description?",
     "options": [
-      "Nebbiolo",
-      "Sangiovese",
-      "Primitivo",
-      "Montepulciano"
+      "The term names a minimum barrel-aging period",
+      "The term covers Tuscan reds made with different grape blends",
+      "The term describes any Italian red wine with a high alcohol level",
+      "The term is a protected name for wines from one town"
     ],
-    "correctAnswer": "Sangiovese",
-    "explanation": "While Super Tuscans often include international varietals like Cabernet Sauvignon, Sangiovese remains the backbone of many, if not all, of them.",
+    "correctAnswer": "The term covers Tuscan reds made with different grape blends",
+    "explanation": "Super Tuscan is an informal term for certain Tuscan reds. Tignanello leads with Sangiovese, while Sassicaia is Cabernet-based.",
     "wrongAnswerExplanations": {
-      "Nebbiolo": "Nebbiolo is from Piedmont and used in Barolo, not Super Tuscan wines.",
-      "Primitivo": "Primitivo is primarily grown in southern Italy, not Tuscany.",
-      "Montepulciano": "Montepulciano is used in central Italian wines but not typically in Super Tuscans."
+      "The term names a minimum barrel-aging period": "The name does not set a shared barrel-aging rule.",
+      "The term describes any Italian red wine with a high alcohol level": "It refers to a tradition in Tuscany, and alcohol level does not define it.",
+      "The term is a protected name for wines from one town": "Specific wines may carry protected appellations. Super Tuscan itself is an informal term."
     },
-    "category": "grapes-and-wine-styles"
+    "category": "world-wine-regions"
   },
   {
     "question": "What does DOCG indicate on an Italian wine label?",
@@ -801,19 +801,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "world-wine-regions"
   },
   {
-    "question": "Which of these is typically a light-bodied red wine?",
+    "question": "A light, fruity red has been sitting in a warm dining room. How should you adjust it before serving?",
     "options": [
-      "Cabernet Sauvignon",
-      "Syrah",
-      "Pinot Noir",
-      "Zinfandel"
+      "Serve it at the warm room temperature",
+      "Chill it to the temperature of an ice-cold beer",
+      "Cool it briefly and serve it slightly chilled",
+      "Warm it a little to bring out the fruit"
     ],
-    "correctAnswer": "Pinot Noir",
-    "explanation": "Pinot Noir is known for its delicate structure and lighter body compared to other red varietals.",
+    "correctAnswer": "Cool it briefly and serve it slightly chilled",
+    "explanation": "A brief chill can freshen a light red and make its fruit more vivid. Serve it cool enough to reduce the warmth without muting its aromas.",
     "wrongAnswerExplanations": {
-      "Cabernet Sauvignon": "Cabernet Sauvignon is typically full-bodied with high tannins and intense flavors.",
-      "Syrah": "Syrah produces full-bodied, powerful wines with dark fruit and spice.",
-      "Zinfandel": "Zinfandel can range from medium to full-bodied, usually with higher alcohol content."
+      "Serve it at the warm room temperature": "A warm room can make the wine feel heavier and emphasize its alcohol.",
+      "Chill it to the temperature of an ice-cold beer": "An ice-cold pour can mute the wine’s aroma and flavor.",
+      "Warm it a little to bring out the fruit": "More warmth can accentuate the alcohol before it helps the fruit."
     },
     "category": "tasting-and-service"
   },
@@ -835,36 +835,36 @@ const BASE_WINE_QUESTIONS = [
     "category": "tasting-and-service"
   },
   {
-    "question": "Which white grape is known for producing full-bodied, often buttery wines, especially when oaked?",
+    "question": "Two pours from the same bottle of dry Chardonnay are served at different temperatures. Why might the ice-cold glass seem less expressive than the lightly chilled one?",
     "options": [
-      "Riesling",
-      "Sauvignon Blanc",
-      "Pinot Grigio",
-      "Chardonnay"
+      "Fewer aroma compounds reach your nose from the colder glass",
+      "The cold glass contains less alcohol than the warmer one",
+      "Cooling turns some of the wine’s fruit aromas into sugar",
+      "The warmer wine has gained aroma from brief bottle aging"
     ],
-    "correctAnswer": "Chardonnay",
-    "explanation": "Chardonnay is a versatile grape that can produce a wide range of styles, but it's particularly known for its full-bodied, buttery, and often oak-influenced expressions.",
+    "correctAnswer": "Fewer aroma compounds reach your nose from the colder glass",
+    "explanation": "At a very cold temperature, fewer aroma compounds readily escape from the wine into the air. The aromas are often easier to smell as the wine warms slightly.",
     "wrongAnswerExplanations": {
-      "Riesling": "Riesling typically produces lighter, more aromatic wines with floral and citrus notes.",
-      "Sauvignon Blanc": "Sauvignon Blanc is known for crisp, herbaceous wines, not buttery, full-bodied ones.",
-      "Pinot Grigio": "Pinot Grigio typically produces light, crisp wines, not full-bodied, buttery ones."
+      "The cold glass contains less alcohol than the warmer one": "Chilling does not remove the wine’s alcohol.",
+      "Cooling turns some of the wine’s fruit aromas into sugar": "Temperature affects aroma release. It does not turn aromas into sugar.",
+      "The warmer wine has gained aroma from brief bottle aging": "The two pours have the same bottle age. What differs is serving temperature."
     },
-    "category": "wine-language-and-production"
+    "category": "tasting-and-service"
   },
   {
-    "question": "What is the ideal temperature range for storing most wines long-term?",
+    "question": "Which steady temperature is closest to a good target for long-term wine storage?",
     "options": [
-      "30-40°F",
-      "45-65°F",
-      "70-80°F",
-      "Below 30°F"
+      "40°F (4°C)",
+      "55°F (13°C)",
+      "65°F (18°C)",
+      "72°F (22°C)"
     ],
-    "correctAnswer": "45-65°F",
-    "explanation": "Most wines are best stored at a consistent temperature between 45-65°F (7-18°C) to ensure proper aging and prevent spoilage.",
+    "correctAnswer": "55°F (13°C)",
+    "explanation": "A stable 55°F (13°C) is within the commonly recommended 50–59°F (10–15°C) cellar range.",
     "wrongAnswerExplanations": {
-      "30-40°F": "This is too cold and could cause wine to freeze, potentially pushing out corks or damaging the wine.",
-      "70-80°F": "This is too warm and would accelerate aging, potentially causing wines to deteriorate quickly.",
-      "Below 30°F": "Freezing temperatures would damage the wine and could cause bottles to break."
+      "40°F (4°C)": "A kitchen refrigerator is useful for short-term chilling. The ideal long-term storage range is warmer.",
+      "65°F (18°C)": "That can be a red-wine serving temperature, but it is warmer than the usual long-term storage target.",
+      "72°F (22°C)": "A room at 72°F is warmer than ideal for long-term storage."
     },
     "category": "tasting-and-service"
   },
@@ -937,19 +937,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "tasting-and-service"
   },
   {
-    "question": "Which type of wine is typically served with chocolate desserts?",
+    "question": "Which wine is a classic match for a rich, sweet dark-chocolate torte?",
     "options": [
-      "Dry Cabernet with firm tannin",
-      "Dry Sauvignon Blanc with herbs",
-      "Sweet Port or Banyuls with richness",
-      "Brut sparkling wine with citrus"
+      "Napa Valley Cabernet Sauvignon",
+      "Dry California Chardonnay",
+      "Late-bottled vintage Port",
+      "Brut sparkling wine"
     ],
-    "correctAnswer": "Sweet Port or Banyuls with richness",
-    "explanation": "Sweet, rich wines like Port or Banyuls pair well with chocolate, as their sweetness and intensity can stand up to the dessert.",
+    "correctAnswer": "Late-bottled vintage Port",
+    "explanation": "A sweet Port can match both the dessert’s sweetness and its intensity. Ruby or late-bottled vintage Port often brings ripe dark-fruit flavors to the pairing.",
     "wrongAnswerExplanations": {
-      "Dry Cabernet with firm tannin": "A dry, tannic red can seem bitter beside a sweet chocolate dessert.",
-      "Dry Sauvignon Blanc with herbs": "Herbal acidity is usually overwhelmed by rich chocolate.",
-      "Brut sparkling wine with citrus": "Dry sparkling wine can taste severe beside a sweet, intense dessert."
+      "Napa Valley Cabernet Sauvignon": "A dry, tannic Cabernet can taste tougher next to a sweet dessert.",
+      "Dry California Chardonnay": "A dry white is often overwhelmed by both the sugar and intensity of dark chocolate.",
+      "Brut sparkling wine": "Brut sparkling wine can taste sharply tart next to a sweet torte."
     },
     "category": "tasting-and-service"
   },
@@ -971,21 +971,21 @@ const BASE_WINE_QUESTIONS = [
     "category": "grapes-and-wine-styles"
   },
   {
-    "question": "Which of these is a common characteristic of a tannic red wine?",
+    "question": "A winemaker wants to understand where the drying grip in a young red came from before it ever touched oak. Which parts of the grape are the main candidates?",
     "options": [
-      "Smooth and soft",
-      "Drying sensation in the mouth",
-      "Fruity and sweet",
-      "Light-bodied"
+      "The clear juice and dissolved sugar",
+      "The flesh and the water in the berries",
+      "The pulp and the acids in the juice",
+      "The skins and seeds, plus stems if used"
     ],
-    "correctAnswer": "Drying sensation in the mouth",
-    "explanation": "Tannins create a drying, sometimes bitter, sensation in the mouth, especially noticeable on the gums and tongue.",
+    "correctAnswer": "The skins and seeds, plus stems if used",
+    "explanation": "Grape tannins come mainly from skins and seeds. Stems can contribute if they are included in the fermentation.",
     "wrongAnswerExplanations": {
-      "Smooth and soft": "High tannins create texture and grip, opposite of smooth and soft.",
-      "Fruity and sweet": "Tannins affect mouthfeel and structure, not fruitiness or sweetness.",
-      "Light-bodied": "Tannic wines are usually medium to full-bodied; tannins add weight and structure."
+      "The clear juice and dissolved sugar": "Sugar can affect sweetness and body, but it is not a source of tannin.",
+      "The flesh and the water in the berries": "The solid grape parts are more important sources of tannin than the watery flesh.",
+      "The pulp and the acids in the juice": "Juice acidity gives tartness. Tannin extraction comes primarily from solid grape parts."
     },
-    "category": "grapes-and-wine-styles"
+    "category": "wine-language-and-production"
   },
   {
     "question": "Which cellar technique moves clear wine into another vessel while leaving settled sediment behind?",
@@ -1073,19 +1073,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "tasting-and-service"
   },
   {
-    "question": "Which type of wine is typically served very chilled, often as a dessert wine?",
+    "question": "Four wines are about to be served. Which is normally poured the coldest?",
     "options": [
-      "Dry red wine",
-      "Dry white wine",
-      "Ice Wine",
-      "Rosé wine"
+      "Barrel-aged Chardonnay",
+      "Light Pinot Noir",
+      "Sweet Icewine",
+      "Full-bodied Cabernet Sauvignon"
     ],
-    "correctAnswer": "Ice Wine",
-    "explanation": "Ice wine or Eiswein is a sweet dessert wine that is best served very chilled to enhance its sweetness and acidity.",
+    "correctAnswer": "Sweet Icewine",
+    "explanation": "Icewine is typically served well chilled. The cool serving temperature keeps its concentrated sweetness feeling fresh.",
     "wrongAnswerExplanations": {
-      "Dry red wine": "Red wines are typically served at cellar temperature, not very chilled.",
-      "Dry white wine": "White wines are served chilled but not as cold as dessert wines.",
-      "Rosé wine": "Rosé is served chilled but not as cold as sweet dessert wines like Ice Wine."
+      "Barrel-aged Chardonnay": "Barrel-aged whites are generally served lightly chilled so their aromas can open up.",
+      "Light Pinot Noir": "Pinot Noir can benefit from a slight chill, with a warmer serving target than Icewine.",
+      "Full-bodied Cabernet Sauvignon": "A full-bodied Cabernet is usually served cool, but well above Icewine’s serving temperature."
     },
     "category": "tasting-and-service"
   },
@@ -1098,9 +1098,9 @@ const BASE_WINE_QUESTIONS = [
       "Albariño"
     ],
     "correctAnswer": "Viognier",
-    "explanation": "Viognier is Virginia's official state grape, known for its aromatic and full-bodied white wines that thrive in the state's climate.",
+    "explanation": "The Virginia Wine Board selected Viognier as a signature grape for its marketing in 2011. It is known for fragrant, often full-bodied white wines.",
     "wrongAnswerExplanations": {
-      "Chardonnay": "While grown in Virginia, Chardonnay is not the official state grape.",
+      "Chardonnay": "Virginia grows Chardonnay widely, but the marketing initiative selected Viognier.",
       "Sauvignon Blanc": "Sauvignon Blanc is grown in Virginia but isn't the signature grape variety.",
       "Albariño": "Albariño is a newer variety showing promise in Virginia but isn't the signature grape."
     },
@@ -1141,19 +1141,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which historical figure is credited with early attempts to grow European grapes in Virginia?",
+    "question": "Which early U.S. president spent decades experimenting with European grapevines in Virginia and recorded a 1774 planting by Tuscan growers in his garden journal?",
     "options": [
       "George Washington",
       "Thomas Jefferson",
       "James Madison",
-      "Patrick Henry"
+      "James Monroe"
     ],
     "correctAnswer": "Thomas Jefferson",
-    "explanation": "Thomas Jefferson was a passionate advocate for viticulture and made significant efforts to establish European grapevines at Monticello.",
+    "explanation": "Jefferson recorded the work of Tuscan growers in his garden journal in April 1774. He repeatedly tried to establish European grapevines at Monticello.",
     "wrongAnswerExplanations": {
-      "George Washington": "While Washington was interested in agriculture, Jefferson was more focused on viticulture.",
-      "James Madison": "Madison wasn't particularly associated with early Virginia viticulture efforts.",
-      "Patrick Henry": "Patrick Henry wasn't known for involvement in early Virginia wine growing attempts."
+      "George Washington": "Washington also experimented with grapes at Mount Vernon. The journal entry about the Tuscan growers belongs to Jefferson.",
+      "James Madison": "Madison farmed at Montpelier. The 1774 planting took place at Jefferson’s estate.",
+      "James Monroe": "Monroe later farmed near Jefferson in Virginia. Jefferson documented the work of the Tuscan growers."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1175,19 +1175,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which site characteristic can help a Northern Virginia vineyard recover after heavy rain?",
+    "question": "After several rainy days, a Virginia grower postpones driving heavy equipment through a vineyard. What can that protect?",
     "options": [
-      "Well-drained, sloping soil",
-      "A low pocket where water collects",
-      "Compacted soil with no pore space",
-      "A permanently saturated root zone"
+      "The open spaces in the soil that let roots get air",
+      "The fruit’s sugar level before the next dry day",
+      "The leaves’ ability to shed dew from their surfaces",
+      "The berries’ natural color as they begin to ripen"
     ],
-    "correctAnswer": "Well-drained, sloping soil",
-    "explanation": "A well-drained slope can move excess water and cold air away from vines, reducing waterlogging and some disease and frost risks.",
+    "correctAnswer": "The open spaces in the soil that let roots get air",
+    "explanation": "Heavy wheels can compact wet soil and leave deep ruts. Preserving pore space helps water and air reach the roots.",
     "wrongAnswerExplanations": {
-      "A low pocket where water collects": "Low pockets can retain water and cold air, increasing vineyard risk.",
-      "Compacted soil with no pore space": "Compaction restricts drainage and root growth.",
-      "A permanently saturated root zone": "Grapevine roots need oxygen; persistent saturation can damage roots and encourage disease."
+      "The fruit’s sugar level before the next dry day": "Driving between the rows does not directly change the amount of sugar in the fruit.",
+      "The leaves’ ability to shed dew from their surfaces": "Leaf wetness is a canopy issue. The heavy equipment mainly affects the wet ground.",
+      "The berries’ natural color as they begin to ripen": "Color development depends on variety and ripening conditions."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1209,19 +1209,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which Italian viticulturist and neighbor of Thomas Jefferson arrived in Virginia in 1773 to plant European grapevines at Colle, near Monticello?",
+    "question": "A Virginia grower wants to estimate how ripe a vineyard block is. Which berries should go into the sample?",
     "options": [
-      "Philip Mazzei",
-      "Dr. Daniel Norborne Norton",
-      "Pascual Harriague",
-      "Agoston Haraszthy"
+      "Berries from the largest clusters in each row",
+      "Berries from sunlit clusters near the row ends",
+      "Berries from several rows and both sides of the vines",
+      "Berries from the darkest clusters near the center"
     ],
-    "correctAnswer": "Philip Mazzei",
-    "explanation": "Jefferson recruited Tuscan horticulturist Philip Mazzei to establish commercial vineyards in Albemarle County in the 1770s before the Revolutionary War interrupted their work.",
+    "correctAnswer": "Berries from several rows and both sides of the vines",
+    "explanation": "Sampling several parts of the block and different exposures gives a better picture of the fruit the crew will pick.",
     "wrongAnswerExplanations": {
-      "Dr. Daniel Norborne Norton": "Dr. Norton cultivated the native Norton grape in Richmond during the 1820s, decades after Mazzei's arrival.",
-      "Pascual Harriague": "Pascual Harriague is credited with establishing Tannat in Uruguay in the 1870s.",
-      "Agoston Haraszthy": "Agoston Haraszthy was a 19th-century pioneer of California viticulture in Sonoma."
+      "Berries from the largest clusters in each row": "Large clusters may develop differently from smaller ones.",
+      "Berries from sunlit clusters near the row ends": "Exposed clusters at the ends can ripen differently from shaded fruit farther in.",
+      "Berries from the darkest clusters near the center": "Choosing by color favors berries that already look ripe."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1277,36 +1277,36 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which statement best describes the grapes grown in Northern Virginia?",
+    "question": "Two wineries pay the same rates for supplies and services. A Northern Virginia estate bottles 600 bottles per run and a larger winery bottles 6,000. Which expense costs the estate more per bottle?",
     "options": [
-      "Growers use European vinifera grapes, hybrids, and some native varieties",
-      "Every vineyard grows only native American grape species",
-      "European wine grapes cannot survive anywhere in the region",
-      "All local wine must be made from a single hybrid grape"
+      "Setting up the bottling line, billed per run",
+      "Buying bottles, billed per dozen",
+      "Buying corks, billed per hundred",
+      "Printing labels, billed per sheet of 50"
     ],
-    "correctAnswer": "Growers use European vinifera grapes, hybrids, and some native varieties",
-    "explanation": "Northern Virginia vineyards grow many Vitis vinifera varieties—including Cabernet Franc, Petit Verdot, Chardonnay, and Viognier—alongside selected hybrids and native grapes.",
+    "correctAnswer": "Setting up the bottling line, billed per run",
+    "explanation": "A flat fee is spread across fewer bottles in a small run. A $600 setup costs $1 per bottle for 600 bottles, but just 10 cents each for 6,000.",
     "wrongAnswerExplanations": {
-      "Every vineyard grows only native American grape species": "European vinifera varieties are widely planted in Northern Virginia.",
-      "European wine grapes cannot survive anywhere in the region": "Many vinifera grapes are successfully cultivated with careful site and disease management.",
-      "All local wine must be made from a single hybrid grape": "Virginia wineries work with many grapes and styles; no such single-grape requirement exists."
+      "Buying bottles, billed per dozen": "Each dozen supplies twelve bottles at the same unit cost for either winery.",
+      "Buying corks, billed per hundred": "Each bottle uses one cork, so the same unit price gives the same cost per bottle.",
+      "Printing labels, billed per sheet of 50": "Each sheet provides 50 labels and both runs use complete sheets, so the unit cost is the same."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which of these is a common characteristic of Virginia's climate that influences its wines?",
+    "question": "A Virginia grower sees leaf disease spreading through a vineyard before the grapes are ripe. Why does protecting healthy leaves still matter?",
     "options": [
-      "Very dry summers",
-      "High humidity",
-      "Consistently cold temperatures",
-      "Volcanic soil"
+      "Healthy leaves keep ripe berries from losing tartness",
+      "Healthy leaves supply sugars that help grapes ripen",
+      "Healthy leaves determine the color of the seeds",
+      "Healthy leaves keep the soil from draining too quickly"
     ],
-    "correctAnswer": "High humidity",
-    "explanation": "Virginia's humid summers can lead to challenges like fungal diseases but also contribute to the unique character of its wines.",
+    "correctAnswer": "Healthy leaves supply sugars that help grapes ripen",
+    "explanation": "Leaves make the sugars that support ripening. Losing too much healthy leaf area before harvest can slow development of the fruit.",
     "wrongAnswerExplanations": {
-      "Very dry summers": "Virginia summers are humid, not dry.",
-      "Consistently cold temperatures": "Virginia has warm summers and variable temperatures, not consistently cold ones.",
-      "Volcanic soil": "Virginia doesn't have significant volcanic soils; this is more characteristic of regions like Oregon."
+      "Healthy leaves keep ripe berries from losing tartness": "Acidity changes with ripeness and temperature. The primary role of leaves here is making sugars.",
+      "Healthy leaves determine the color of the seeds": "Seed color changes as berries mature. It is not the main reason to protect the canopy.",
+      "Healthy leaves keep the soil from draining too quickly": "Soil drainage depends mainly on the site and soil profile."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1345,19 +1345,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "In what year was the Middleburg Virginia American Viticultural Area established?",
+    "question": "A Virginia wine lists Middleburg Virginia as its American Viticultural Area (AVA). Which claim about grape origin follows from that designation?",
     "options": [
-      "1982",
-      "1996",
-      "2012",
-      "2021"
+      "At least 85% of the wine comes from grapes grown in the named area",
+      "At least 85% of the wine comes from one vineyard in the area",
+      "All the grapes come from land the winery owns in the area",
+      "All the grapes were picked in the same year in the area"
     ],
-    "correctAnswer": "2012",
-    "explanation": "The federal Middleburg Virginia AVA was established on September 13, 2012, recognizing the area's distinct grape-growing geography.",
+    "correctAnswer": "At least 85% of the wine comes from grapes grown in the named area",
+    "explanation": "Under federal rules, at least 85% of the wine must come from grapes grown within the named AVA. The designation also has a finishing-location requirement.",
     "wrongAnswerExplanations": {
-      "1982": "The Middleburg Virginia AVA had not yet been established in 1982.",
-      "1996": "The federal establishment date came later, in 2012.",
-      "2021": "The designation was already in place for nearly a decade by 2021."
+      "At least 85% of the wine comes from one vineyard in the area": "The grapes can come from several vineyards within an AVA.",
+      "All the grapes come from land the winery owns in the area": "An AVA designation by itself does not require winery-owned vineyards.",
+      "All the grapes were picked in the same year in the area": "Vintage labeling is separate from the named growing area."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1383,15 +1383,15 @@ const BASE_WINE_QUESTIONS = [
     "options": [
       "Pinot Noir",
       "Merlot",
-      "Riesling",
-      "Viognier"
+      "Syrah",
+      "Grenache"
     ],
     "correctAnswer": "Merlot",
     "explanation": "Merlot is a common blending partner with Cabernet Franc (and sometimes Cabernet Sauvignon and Petit Verdot) in Virginia's Bordeaux-style red wines.",
     "wrongAnswerExplanations": {
       "Pinot Noir": "Pinot Noir is not typically used in Bordeaux-style blends.",
-      "Riesling": "Riesling is a white grape, not used in red blends.",
-      "Viognier": "Viognier is a white grape, not used in red blends."
+      "Syrah": "Syrah is more typical of Rhône-style blends. Merlot is a traditional Bordeaux partner for Cabernet Franc.",
+      "Grenache": "Grenache is a common component of southern Rhône blends."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1464,36 +1464,36 @@ const BASE_WINE_QUESTIONS = [
     "category": "world-wine-regions"
   },
   {
-    "question": "The Alentejo region of Portugal is responsible for producing over 50% of the world's supply of what winemaking material?",
+    "question": "Portugal is a leading source of a wine closure harvested from trees in regions such as Alentejo. Which part of the tree supplies the material?",
     "options": [
-      "Glass bottles",
-      "Oak barrels",
-      "Cork",
-      "Synthetic closures"
+      "The heartwood",
+      "The seed husk",
+      "The outer bark",
+      "The soft inner wood"
     ],
-    "correctAnswer": "Cork",
-    "explanation": "The Alentejo is home to massive forests of Quercus suber (Cork Oak), making Portugal the global leader in natural cork production.",
+    "correctAnswer": "The outer bark",
+    "explanation": "Natural cork is cut from the outer bark of the cork oak. The bark can regrow after skilled harvesting.",
     "wrongAnswerExplanations": {
-      "Glass bottles": "Bottle manufacturing is spread globally; Alentejo is specific to agriculture.",
-      "Oak barrels": "Most premium barrels come from French or American oak forests.",
-      "Synthetic closures": "These are manufactured in factories, not harvested from Alentejo forests."
+      "The heartwood": "Heartwood is the older central wood. Cork is harvested without cutting down the tree.",
+      "The seed husk": "Cork oak seeds are acorns. They do not provide the material for natural stoppers.",
+      "The soft inner wood": "Cork comes from the bark rather than the trunk’s interior."
     },
     "category": "world-wine-regions"
   },
   {
-    "question": "What is the unique soil type of the Douro Valley that allows vines to thrive in high heat by retaining moisture?",
+    "question": "In Portugal’s Douro Valley, what makes the region’s fractured rock useful to vines during dry summers?",
     "options": [
-      "Schist",
-      "Chalk",
-      "Volcanic Ash",
-      "Clay"
+      "Cracks allow water to reach deeper roots",
+      "Dark surfaces reflect heat away from the soil",
+      "Thin layers keep rainwater near the surface",
+      "Smooth rock faces slow evaporation from leaves"
     ],
-    "correctAnswer": "Schist",
-    "explanation": "Schist is a laminated rock that breaks vertically, allowing vine roots to grow deep into the earth to find water during dry summers.",
+    "correctAnswer": "Cracks allow water to reach deeper roots",
+    "explanation": "Schist is a signature rock of the Douro. Water can seep between its layers to reach roots well below the surface.",
     "wrongAnswerExplanations": {
-      "Chalk": "Famous in Champagne, France, for its drainage and acidity retention.",
-      "Volcanic Ash": "Common in Canary Islands or Mt. Etna, but not the Douro.",
-      "Clay": "While present in some regions, it is the rock-hard Schist that defines Douro terroir."
+      "Dark surfaces reflect heat away from the soil": "Dark rock absorbs heat during the day.",
+      "Thin layers keep rainwater near the surface": "Water can travel deep through the fractures, away from the rapidly drying surface.",
+      "Smooth rock faces slow evaporation from leaves": "Water loss from leaves depends on conditions around the canopy."
     },
     "category": "world-wine-regions"
   },
@@ -1510,12 +1510,12 @@ const BASE_WINE_QUESTIONS = [
     "wrongAnswerExplanations": {
       "Stainless steel tanks": "These are used for modern, temperature-controlled winemaking.",
       "Small oak barriques": "A French tradition used for imparting vanilla and spice flavors.",
-      "Concrete eggs": "A modern biodynamic trend, not the ancient 'Talha' tradition."
+      "Concrete eggs": "Concrete eggs are used in modern cellars. Traditional talha vessels are made from clay."
     },
     "category": "world-wine-regions"
   },
   {
-    "question": "Which bold red grape variety has become the undisputed signature grape of Uruguay?",
+    "question": "Which bold red grape is considered Uruguay’s signature variety?",
     "options": [
       "Merlot",
       "Tannat",
@@ -1523,7 +1523,7 @@ const BASE_WINE_QUESTIONS = [
       "Carmenere"
     ],
     "correctAnswer": "Tannat",
-    "explanation": "Uruguayan Tannat is known for being more approachable and softer than its French ancestors, while maintaining its firm structure.",
+    "explanation": "Tannat is Uruguay’s flagship grape. It typically makes structured red wines with noticeable tannins.",
     "wrongAnswerExplanations": {
       "Merlot": "Grows well in Uruguay but is not the national signature.",
       "Syrah": "Common in the 'New World' but Tannat is Uruguay's claim to fame.",
@@ -1549,21 +1549,21 @@ const BASE_WINE_QUESTIONS = [
     "category": "world-wine-regions"
   },
   {
-    "question": "Who is credited with bringing the first Tannat vines to Uruguay in the 1870s?",
+    "question": "A winery switches to lighter glass for its standard bottles. Which environmental benefit is most directly linked to the change?",
     "options": [
-      "Thomas Jefferson",
-      "Pascual Harriague",
-      "James Busby",
-      "Agoston Haraszthy"
+      "Lower electricity use in refrigerated cellars",
+      "Lower emissions from glassmaking and transport",
+      "Less water needed to rinse bottles before filling",
+      "Less cardboard needed to separate bottles in a case"
     ],
-    "correctAnswer": "Pascual Harriague",
-    "explanation": "Harriague, a Basque settler, successfully cultivated the grape in the Salto region, which is why Tannat is sometimes called 'Harriague' locally.",
+    "correctAnswer": "Lower emissions from glassmaking and transport",
+    "explanation": "Using less glass per bottle can reduce manufacturing energy and the fuel needed to move a shipment.",
     "wrongAnswerExplanations": {
-      "Thomas Jefferson": "Jefferson tried to bring European vines to Virginia, not Uruguay.",
-      "James Busby": "Known as the father of the Australian wine industry.",
-      "Agoston Haraszthy": "Founder of Buena Vista Winery and father of California viticulture."
+      "Lower electricity use in refrigerated cellars": "Cellar cooling depends mainly on the space, insulation and temperature setting.",
+      "Less water needed to rinse bottles before filling": "Rinsing depends on the equipment and bottle dimensions.",
+      "Less cardboard needed to separate bottles in a case": "Lighter bottles can still require the same dividers and protection."
     },
-    "category": "world-wine-regions"
+    "category": "wine-language-and-production"
   },
   {
     "question": "Compared to French Tannat, Uruguayan Tannat is generally described as being...",
@@ -1608,7 +1608,7 @@ const BASE_WINE_QUESTIONS = [
       "Mealybugs"
     ],
     "correctAnswer": "Phylloxera",
-    "explanation": "Thanks to the Andes mountains and the Pacific Ocean acting as natural barriers, Chile remains phylloxera-free, allowing many vines to grow on their own roots.",
+    "explanation": "Chile is recognized for remaining free of grape phylloxera. Many vineyards can grow vines on their own roots.",
     "wrongAnswerExplanations": {
       "Glassy-winged Sharpshooter": "Spreads Pierce's disease, primarily a concern in California.",
       "Spider Mites": "A common vineyard pest found in Chile and elsewhere.",
@@ -1651,19 +1651,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "world-wine-regions"
   },
   {
-    "question": "While Malbec is the king of red grapes in Argentina, which unique white grape is considered its aromatic white 'queen'?",
+    "question": "Argentina is well known for Malbec. Which white grape is the country’s distinctive floral and aromatic specialty?",
     "options": [
+      "Pinot Grigio",
+      "Sauvignon Blanc",
       "Torrontés",
-      "Viognier",
-      "Riesling",
-      "Gewürztraminer"
+      "Chardonnay"
     ],
     "correctAnswer": "Torrontés",
-    "explanation": "Torrontés is an indigenous Argentine grape known for its intense floral aromas of jasmine and geranium.",
+    "explanation": "Torrontés Riojano is a South American cross of Muscat of Alexandria and Criolla Chica. Its floral aromas make it an Argentine specialty.",
     "wrongAnswerExplanations": {
-      "Viognier": "Grows well in Argentina, but Torrontés is the unique national specialty.",
-      "Riesling": "Mostly associated with Germany and cooler climates like Virginia or the Finger Lakes.",
-      "Gewürztraminer": "Known for lychee notes, it is much less common in Argentina than Torrontés."
+      "Pinot Grigio": "Pinot Grigio is grown internationally and has a particularly strong association with Italy.",
+      "Sauvignon Blanc": "Argentina grows Sauvignon Blanc, a grape also closely associated with the Loire Valley and New Zealand.",
+      "Chardonnay": "Argentina also makes Chardonnay. The distinctive floral grape in this question is Torrontés."
     },
     "category": "world-wine-regions"
   },
@@ -1730,7 +1730,7 @@ const BASE_WINE_QUESTIONS = [
     "explanation": "The Zonda can reach high speeds and high temperatures, sometimes damaging flowering vines but also helping prevent grape diseases.",
     "wrongAnswerExplanations": {
       "A type of irrigation canal": "These are called 'Acequias' in Mendoza.",
-      "A specific type of granite soil": "Terras are varied, but Zonda refers to the air.",
+      "A specific type of granite soil": "The name refers to a wind, rather than a vineyard soil.",
       "A traditional harvest festival": "The famous harvest festival in Mendoza is called 'Fiesta Nacional de la Vendimia'."
     },
     "category": "world-wine-regions"
@@ -1744,7 +1744,7 @@ const BASE_WINE_QUESTIONS = [
       "Viura"
     ],
     "correctAnswer": "Petit Manseng",
-    "explanation": "Native to Jurançon in SW France, Petit Manseng is perfectly adapted to Loudoun’s humidity because its loose clusters and thick skins resist rot.",
+    "explanation": "In Virginia, Petit Manseng’s thick skins and loose clusters can help fruit stay sound while retaining bright acidity.",
     "wrongAnswerExplanations": {
       "Chardonnay": "A Burgundy native that is popular but more prone to rot in Virginia's humidity.",
       "Chenin Blanc": "The star of the Loire Valley, not typically associated with SW France or Loudoun's primary white specialties.",
@@ -1787,104 +1787,104 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "In 1787, which future US President visited Bordeaux and Southwest France, meticulously cataloging renowned vineyards that influenced Virginia wine history?",
+    "question": "Thomas Jefferson wrote about the wines he tasted in France in 1787. Why are his notes different from a modern critic’s account of a current release?",
     "options": [
-      "George Washington",
-      "Thomas Jefferson",
-      "Alexander Hamilton",
-      "John Adams"
+      "They give laboratory measures of alcohol and sugar",
+      "They predict which vines will ripen in Virginia today",
+      "They document the wines and preferences of his era",
+      "They give the exact recipe used by every producer he visited"
     ],
-    "correctAnswer": "Thomas Jefferson",
-    "explanation": "As Minister to France, Jefferson’s tours of Bordeaux and Occitanie convinced him that Virginia could produce world-class wine from the same varietals.",
+    "correctAnswer": "They document the wines and preferences of his era",
+    "explanation": "Historical tasting notes record the wines and tastes of that period. They can tell us what a visitor encountered, without establishing how a wine now made in the same region will taste.",
     "wrongAnswerExplanations": {
-      "George Washington": "While he grew grapes, he was more focused on whiskey and general farming.",
-      "Alexander Hamilton": "More focused on urban finance than rural viticulture.",
-      "John Adams": "Preferred cider over wine, according to most historical accounts."
+      "They give laboratory measures of alcohol and sugar": "A travel diary is a first-person description, rather than a laboratory analysis.",
+      "They predict which vines will ripen in Virginia today": "Modern Virginia ripening depends on grape variety, weather, and site.",
+      "They give the exact recipe used by every producer he visited": "A visitor’s account does not document every step of winemaking for each producer."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which red grape gives the wines of Madiran their famously powerful tannic structure?",
+    "question": "A dry wine tastes a little flat next to pasta with a bright tomato sauce. What wine characteristic would be most useful to change?",
     "options": [
-      "Tannat",
-      "Grenache",
-      "Pinot Noir",
-      "Barbera"
+      "More oak flavor to match the tomatoes",
+      "More acidity to keep the pairing fresh",
+      "More alcohol to give the wine additional weight",
+      "More tannin to balance the sauce"
     ],
-    "correctAnswer": "Tannat",
-    "explanation": "Tannat is the defining red grape of Madiran in southwest France. Its name reflects the grape's naturally high tannin levels.",
+    "correctAnswer": "More acidity to keep the pairing fresh",
+    "explanation": "Food with noticeable acidity can make a low-acid wine feel dull. A comparably bright wine can still taste lively alongside the sauce.",
     "wrongAnswerExplanations": {
-      "Grenache": "A thin-skinned grape that loves the heat of the Southern Rhône and Spain.",
-      "Pinot Noir": "A delicate, low-tannin grape that struggles with the heat and humidity of Northern Virginia.",
-      "Barbera": "An Italian grape from Piedmont known for high acidity rather than heavy tannins."
+      "More oak flavor to match the tomatoes": "Oak can change aroma, but it does not solve the mismatch in acidity.",
+      "More alcohol to give the wine additional weight": "Additional alcohol adds warmth or weight. It does not make the wine taste brighter.",
+      "More tannin to balance the sauce": "Tannin creates grip. It does not replace freshness from acidity."
     },
-    "category": "world-wine-regions"
+    "category": "tasting-and-service"
   },
   {
     "question": "Which red grape is especially associated with the clay-rich Right Bank of Bordeaux?",
     "options": [
       "Cabernet Sauvignon",
       "Merlot",
-      "Riesling",
-      "Albariño"
+      "Syrah",
+      "Pinot Noir"
     ],
     "correctAnswer": "Merlot",
     "explanation": "Merlot is central to Right Bank appellations such as Pomerol and Saint-Émilion, where clay-rich soils suit the variety.",
     "wrongAnswerExplanations": {
       "Cabernet Sauvignon": "Dominates the 'Left Bank' gravel soils of Bordeaux.",
-      "Riesling": "A cool-climate white grape from Germany or Alsace.",
-      "Albariño": "A Spanish/Portuguese white grape, though very popular in Loudoun now."
+      "Syrah": "Syrah is a signature grape of the northern Rhône.",
+      "Pinot Noir": "Pinot Noir is more closely associated with Burgundy."
     },
     "category": "world-wine-regions"
   },
   {
-    "question": "Which Bordeaux varietal is often used in very small percentages to add deep color and spice, a practice mirrored in Loudoun 'Meritage' blends?",
+    "question": "A Virginia winery grows both early-ripening and late-ripening red grapes. Why keep both in a difficult growing season?",
     "options": [
-      "Chardonnay",
-      "Petit Verdot",
-      "Pinot Grigio",
-      "Tempranillo"
+      "The winery can adjust its blend using the lots that ripened best",
+      "The winery can pick every lot on one date without testing ripeness",
+      "The winery can count on each lot having the same acidity",
+      "The winery can keep all grapes on the vine until the latest lot is ready"
     ],
-    "correctAnswer": "Petit Verdot",
-    "explanation": "Petit Verdot ripens late and provides deep color and firm structure. It is becoming a standalone varietal in Virginia.",
+    "correctAnswer": "The winery can adjust its blend using the lots that ripened best",
+    "explanation": "Different ripening schedules give growers more options if rain or cool weather affects one part of the harvest.",
     "wrongAnswerExplanations": {
-      "Chardonnay": "A white grape, never used for color in red Bordeaux blends.",
-      "Pinot Grigio": "A white grape used for light, crisp wines.",
-      "Tempranillo": "The main grape of Rioja, Spain, not used in traditional Bordeaux blends."
+      "The winery can pick every lot on one date without testing ripeness": "Different ripening times usually call for different harvest decisions.",
+      "The winery can count on each lot having the same acidity": "Acidity varies with variety, weather, and harvest timing.",
+      "The winery can keep all grapes on the vine until the latest lot is ready": "Holding early-ripening fruit that long may risk quality in a cool or wet season."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Blanquette de Limoux is traditionally cited as an early recorded sparkling wine. What year appears in that historic claim?",
+    "question": "A sparkling-wine producer uses a large sealed tank for the second fermentation. Why are bubbles still present when the wine reaches the bottle?",
     "options": [
-      "1531",
-      "1668",
-      "1729",
-      "1815"
+      "A chilled filter adds bubbles as the wine leaves the tank",
+      "New yeast produces bubbles once the bottle reaches the shop",
+      "The tank retains fermentation gas, and bottling holds it under pressure",
+      "The tank lets gas escape so the wine can absorb air at bottling"
     ],
-    "correctAnswer": "1531",
-    "explanation": "Records from the Abbey of Saint-Hilaire near Limoux are traditionally cited for sparkling wine in 1531, well before Champagne became globally famous.",
+    "correctAnswer": "The tank retains fermentation gas, and bottling holds it under pressure",
+    "explanation": "A sealed pressure tank retains the carbon dioxide made during fermentation. Bottling under pressure helps keep it dissolved.",
     "wrongAnswerExplanations": {
-      "1668": "This date is often connected in popular legend with Dom Pérignon, not the Limoux record.",
-      "1729": "That is associated with the founding era of early Champagne houses, later than the Limoux record.",
-      "1815": "This is centuries after the traditional 1531 Limoux reference."
+      "A chilled filter adds bubbles as the wine leaves the tank": "Filtration can remove particles. It does not generate carbon dioxide.",
+      "New yeast produces bubbles once the bottle reaches the shop": "The tank method makes the bubbles in the tank before bottling.",
+      "The tank lets gas escape so the wine can absorb air at bottling": "Venting the tank would let carbon dioxide escape. Air picked up at bottling does not provide the intended sparkle."
     },
-    "category": "world-wine-regions"
+    "category": "wine-language-and-production"
   },
   {
-    "question": "What broad geographic influence do Bordeaux and Loudoun County both experience?",
+    "question": "A Virginia grower expects a few days of rain near harvest. Which decision best uses evidence from the vineyard?",
     "options": [
-      "High alpine vineyards above 4,500 feet",
-      "Waterways and nearby uplands that shape local climate",
-      "Volcanic ash soils formed by ancient calderas",
-      "A rain-shadow desert dependent on snowmelt irrigation"
+      "Use last year’s harvest date for every block",
+      "Pick the block with the darkest berries first",
+      "Pick the block with the highest yield first",
+      "Compare fruit condition and ripeness block by block"
     ],
-    "correctAnswer": "Waterways and nearby uplands that shape local climate",
-    "explanation": "Bordeaux is shaped by the Atlantic and major rivers, while Loudoun is influenced by the Potomac River and the Blue Ridge foothills. Water and terrain help create local temperature and airflow patterns.",
+    "correctAnswer": "Compare fruit condition and ripeness block by block",
+    "explanation": "Tasting berries and checking ripeness and fruit condition help the grower weigh the value of more time against the risk of rain and rot.",
     "wrongAnswerExplanations": {
-      "High alpine vineyards above 4,500 feet": "Neither region is defined by extremely high alpine vineyards.",
-      "Volcanic ash soils formed by ancient calderas": "Volcanic calderas are not the defining geology of either region.",
-      "A rain-shadow desert dependent on snowmelt irrigation": "Both regions receive meaningful rainfall and are not desert wine regions."
+      "Use last year’s harvest date for every block": "Growing seasons vary, so last year’s date is only a reference.",
+      "Pick the block with the darkest berries first": "Color alone cannot tell the grower about acidity, flavor, or rot.",
+      "Pick the block with the highest yield first": "Yield does not tell the grower which fruit is ready or at risk."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1901,7 +1901,7 @@ const BASE_WINE_QUESTIONS = [
     "wrongAnswerExplanations": {
       "Pinot Noir": "Pinot Noir is generally associated with lighter-bodied wines and red-fruit aromas rather than Cabernet Franc's peppery Virginia profile.",
       "Chambourcin": "Chambourcin is a French-American hybrid known for berry flavors, herbal aromas, and crisp acidity.",
-      "Norton": "Norton is Virginia's historic native grape, known for deep color, bright acidity, and dark-fruit flavors."
+      "Norton": "Norton is a heritage Virginia grape known for deeply colored reds. The peppery, tobacco-like profile here points to Cabernet Franc."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1910,15 +1910,15 @@ const BASE_WINE_QUESTIONS = [
     "options": [
       "Tannat",
       "Gamay",
-      "Pinot Grigio",
+      "Pinot Noir",
       "Barbera"
     ],
     "correctAnswer": "Tannat",
-    "explanation": "Tannat's thick skins and disease resistance suit Virginia vineyards well, producing deeply colored reds with firm tannins and dark-fruit intensity.",
+    "explanation": "Tannat is a signature grape of Madiran in southwestern France. Virginia growers also use it for structured reds with firm tannins.",
     "wrongAnswerExplanations": {
       "Gamay": "Gamay is the light-bodied, low-tannin red grape of Beaujolais.",
-      "Pinot Grigio": "Pinot Grigio is a white-wine grape variety, not a bold, high-tannin red.",
-      "Barbera": "Barbera is an Italian red grape prized primarily for bright acidity and low tannins rather than heavy tannic grip."
+      "Barbera": "Barbera is an Italian red grape prized primarily for bright acidity and low tannins rather than heavy tannic grip.",
+      "Pinot Noir": "Pinot Noir typically has thinner skins and gentler tannins than Tannat."
     },
     "category": "virginia-and-local-terroir"
   },
@@ -1940,7 +1940,7 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which native American wine grape was first cultivated in Richmond, Virginia, during the 1820s?",
+    "question": "Which heritage American grape was introduced by a Richmond grower in the early 1800s and still appears on Virginia wine lists?",
     "options": [
       "Norton",
       "Cabernet Franc",
@@ -1948,50 +1948,50 @@ const BASE_WINE_QUESTIONS = [
       "Petit Verdot"
     ],
     "correctAnswer": "Norton",
-    "explanation": "Richmond physician and horticulturist Dr. Daniel Norborne Norton created the Norton grape through crossbreeding in the 1820s. It is recognized as America's oldest cultivated native wine grape.",
+    "explanation": "Daniel Norborne Norton grew and introduced Norton from Richmond, Virginia. Modern genetic research identifies both North American and European ancestry.",
     "wrongAnswerExplanations": {
-      "Cabernet Franc": "Cabernet Franc originated in France and is a Vitis vinifera grape, not a native Virginia creation.",
-      "Chambourcin": "Chambourcin is a French-American hybrid developed in France, not the Richmond grape created by Dr. Norton.",
-      "Petit Verdot": "Petit Verdot is a French Bordeaux grape that later found success in Virginia."
+      "Cabernet Franc": "Cabernet Franc is a European variety widely grown in Virginia.",
+      "Chambourcin": "Chambourcin is a French-American hybrid developed much later.",
+      "Petit Verdot": "Petit Verdot is a European variety long associated with Bordeaux."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which Virginia white grape has loose clusters that allow it to remain on the vine for off-dry and dessert-wine production?",
+    "question": "A Virginia winemaker wants a sweet version and a dry version from ripe Petit Manseng. Which decision directly controls how much grape sugar remains?",
     "options": [
-      "Petit Manseng",
-      "Chardonnay",
-      "Sauvignon Blanc",
-      "Pinot Grigio"
+      "How long the sealed bottles spend in the cellar",
+      "Whether the harvested grapes are pressed by hand",
+      "How far the fermentation is allowed to proceed",
+      "What color glass the producer uses"
     ],
-    "correctAnswer": "Petit Manseng",
-    "explanation": "Petit Manseng's loosely packed clusters help it remain healthy late into the growing season, supporting dry, off-dry, and dessert-wine styles.",
+    "correctAnswer": "How far the fermentation is allowed to proceed",
+    "explanation": "Fermenting the juice nearly to dryness uses most of its fermentable sugar. Ending fermentation earlier can retain more of the grape’s sugar.",
     "wrongAnswerExplanations": {
-      "Chardonnay": "Chardonnay produces many styles in Virginia, but it is not especially identified by the loose-cluster trait described here.",
-      "Sauvignon Blanc": "Sauvignon Blanc is known for acidity and aromatic freshness rather than late-harvest suitability from loose clusters.",
-      "Pinot Grigio": "Pinot Grigio is generally made in a fresh, dry style and is not the Virginia grape described here."
+      "How long the sealed bottles spend in the cellar": "Bottle aging does not restore sugar that yeast has already consumed.",
+      "Whether the harvested grapes are pressed by hand": "Pressing changes juice extraction, but it does not directly determine how far yeast will consume the sugar.",
+      "What color glass the producer uses": "Glass color does not change the sugar left at bottling."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which hardy, thick-skinned hybrid grape can produce dry, late-harvest, and ice-wine styles in Virginia?",
+    "question": "A northern Virginia grower is considering a cold-hardy white hybrid such as Vidal Blanc. What does winter hardiness help the grower manage?",
     "options": [
-      "Vidal Blanc",
-      "Merlot",
-      "Viognier",
-      "Cabernet Sauvignon"
+      "How quickly the chilled juice will start fermenting",
+      "How well the dormant vine survives low temperatures",
+      "How quickly berries cool after a summer shower",
+      "How much acidity remains if the fruit is picked late"
     ],
-    "correctAnswer": "Vidal Blanc",
-    "explanation": "Vidal Blanc handles varied growing conditions and produces wines ranging from crisp and dry to sweet late-harvest and ice-wine styles.",
+    "correctAnswer": "How well the dormant vine survives low temperatures",
+    "explanation": "Winter hardiness helps dormant vines and buds survive low temperatures. Tender new growth after budbreak can still be damaged by spring frost.",
     "wrongAnswerExplanations": {
-      "Merlot": "Merlot is a red Vitis vinifera grape and is not the hardy white hybrid described here.",
-      "Viognier": "Viognier is an aromatic Vitis vinifera white grape, not a thick-skinned hybrid.",
-      "Cabernet Sauvignon": "Cabernet Sauvignon is a red Vitis vinifera grape and is not used for the range of white-wine styles described."
+      "How quickly the chilled juice will start fermenting": "Fermentation is managed at the winery. Winter hardiness concerns the vine.",
+      "How quickly berries cool after a summer shower": "Summer fruit temperature depends on conditions around the clusters.",
+      "How much acidity remains if the fruit is picked late": "Harvest acidity depends on variety, season, and ripeness. Winter hardiness describes cold tolerance."
     },
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "What is the term for a person who makes wine?",
+    "question": "Which term can refer to a winemaker or a winery proprietor in U.S. wine usage?",
     "options": [
       "Sommelier",
       "Cooper",
@@ -1999,7 +1999,7 @@ const BASE_WINE_QUESTIONS = [
       "Viticulturist"
     ],
     "correctAnswer": "Vintner",
-    "explanation": "A vintner or winemaker is responsible for producing wine, from processing the grapes through fermentation, aging, and blending.",
+    "explanation": "Vintner is a term used for a winemaker or winery proprietor. A viticulturist focuses on growing grapes.",
     "wrongAnswerExplanations": {
       "Sommelier": "A sommelier specializes in wine service, selection, education, and food pairing rather than wine production.",
       "Cooper": "A cooper is a craftsperson who makes and repairs wooden barrels.",
@@ -2229,19 +2229,19 @@ const BASE_WINE_QUESTIONS = [
     "category": "wine-language-and-production"
   },
   {
-    "question": "What are lees in winemaking?",
+    "question": "A winery wants a clear young wine to lose as little aroma as possible before bottling. Why might it check a small test sample before treating the whole tank?",
     "options": [
-      "Spent yeast and fine sediment after fermentation",
-      "Whole clusters and stems added before fermentation",
-      "Sugar and wine added after sparkling-wine disgorgement",
-      "The air space above wine in a barrel"
+      "To see how the treatment affects clarity and flavor",
+      "To determine which grape was planted in the vineyard",
+      "To measure whether the wine can complete a second fermentation",
+      "To reassess the average age of the barrels"
     ],
-    "correctAnswer": "Spent yeast and fine sediment after fermentation",
-    "explanation": "Lees are deposits of spent yeast and other fine particles that settle after fermentation. Carefully aging wine on fine lees can add texture and complexity.",
+    "correctAnswer": "To see how the treatment affects clarity and flavor",
+    "explanation": "A small trial lets the winemaker compare clarity and flavor before applying a treatment to the entire lot.",
     "wrongAnswerExplanations": {
-      "Whole clusters and stems added before fermentation": "Whole clusters are fermentation material, not lees.",
-      "Sugar and wine added after sparkling-wine disgorgement": "That addition is dosage.",
-      "The air space above wine in a barrel": "That space is ullage."
+      "To determine which grape was planted in the vineyard": "The producer’s vineyard and lot records identify the grape.",
+      "To measure whether the wine can complete a second fermentation": "A separate fermentation trial could answer that, but this trial is about a clarification choice.",
+      "To reassess the average age of the barrels": "Barrel records track barrel age. A clarification test compares results in the wine."
     },
     "category": "wine-language-and-production"
   },
@@ -2484,60 +2484,514 @@ const BASE_WINE_QUESTIONS = [
     "category": "virginia-and-local-terroir"
   },
   {
-    "question": "Which aromatic grape is one of Traminette's parents?",
+    "question": "A shop highlights a gold medal for the 2021 vintage while selling the 2023 release of the same wine. What should you expect from the newer bottle?",
     "options": [
-      "Cabernet Sauvignon",
-      "Chardonnay",
-      "Norton",
-      "Gewürztraminer"
+      "Expect similar ripeness because the vineyard is the same",
+      "Expect the same blend because the producer kept the name",
+      "Expect the same flavor once both vintages reach the same age",
+      "Expect possible differences because growing conditions vary"
     ],
-    "correctAnswer": "Gewürztraminer",
-    "explanation": "Traminette was bred from Gewürztraminer and the hybrid Joannes Seyve 23.416, giving it pronounced floral and spicy aromas.",
+    "correctAnswer": "Expect possible differences because growing conditions vary",
+    "explanation": "The award applies to the wine judged. Weather and harvest decisions can change the flavor of a later vintage.",
     "wrongAnswerExplanations": {
-      "Cabernet Sauvignon": "Cabernet Sauvignon is not a parent of Traminette.",
-      "Chardonnay": "Chardonnay is not part of Traminette's documented parentage.",
-      "Norton": "Norton is a historic American grape but is not a parent of Traminette."
+      "Expect similar ripeness because the vineyard is the same": "The same vineyard can experience a cooler or warmer growing season from one year to the next.",
+      "Expect the same blend because the producer kept the name": "The winemaker can change the proportions of a blend between years.",
+      "Expect the same flavor once both vintages reach the same age": "Equal time in the bottle cannot erase differences in the fruit at harvest."
     },
     "category": "tasting-and-service"
   },
   {
-    "question": "Which wine styles can Seyval Blanc produce?",
+    "question": "A Virginia grower leaves some foliage around grape clusters on the hot afternoon side of a row. Why keep those leaves in place?",
     "options": [
-      "Crisp still whites and sparkling wines",
-      "Full-bodied, high-tannin reds for long aging",
-      "Sweet fortified wines aged oxidatively in barrel",
-      "Deeply colored spicy red blends with dark fruit"
+      "To give sensitive clusters some protection from intense sunlight",
+      "To make the grapes ripen faster than fully exposed fruit",
+      "To make the soil drain more quickly after a storm",
+      "To replace the need to watch for disease in the canopy"
     ],
-    "correctAnswer": "Crisp still whites and sparkling wines",
-    "explanation": "Seyval Blanc is a white hybrid grape valued for its acidity. It can make fresh still wines and can also provide a useful base for sparkling wine.",
+    "correctAnswer": "To give sensitive clusters some protection from intense sunlight",
+    "explanation": "Shade from leaves can lower the fruit’s exposure to intense sun and help limit sunburn. Growers balance shade with the need for airflow.",
     "wrongAnswerExplanations": {
-      "Full-bodied, high-tannin reds for long aging": "Seyval Blanc is a white hybrid with naturally useful acidity.",
-      "Sweet fortified wines aged oxidatively in barrel": "Fortified oxidative wine is not Seyval Blanc's defining style.",
-      "Deeply colored spicy red blends with dark fruit": "Seyval Blanc does not produce red wine."
+      "To make the grapes ripen faster than fully exposed fruit": "Shade can slow warming. It does not normally speed ripening relative to direct sun.",
+      "To make the soil drain more quickly after a storm": "Leaving foliage around fruit does not change soil drainage.",
+      "To replace the need to watch for disease in the canopy": "A grower still needs to consider airflow, humidity, and disease."
     },
-    "category": "grapes-and-wine-styles"
+    "category": "virginia-and-local-terroir"
   },
   {
-    "question": "How can the Potomac River and Blue Ridge foothills influence Loudoun vineyard sites?",
+    "question": "A Loudoun vineyard has a valley floor and a nearby hillside. On a clear, calm spring night, which site is most likely to collect cold air?",
     "options": [
-      "They create local differences in temperature, airflow, and frost risk",
-      "They make every vineyard site share the same climate",
-      "They prevent all summer humidity from reaching grapevines",
-      "They guarantee that vines never need drainage planning"
+      "A low hollow with little air drainage",
+      "A ridge exposed to passing breezes",
+      "A midslope row above the valley floor",
+      "A sloping field open at its lower end"
     ],
-    "correctAnswer": "They create local differences in temperature, airflow, and frost risk",
-    "explanation": "Water, elevation, slope, and cold-air movement create small but meaningful site differences across Loudoun County, so vineyard conditions can vary over short distances.",
+    "correctAnswer": "A low hollow with little air drainage",
+    "explanation": "Cold air flows downhill and collects in low pockets, which raises frost risk for new shoots.",
     "wrongAnswerExplanations": {
-      "They make every vineyard site share the same climate": "Terrain and exposure create variation rather than uniform conditions.",
-      "They prevent all summer humidity from reaching grapevines": "Loudoun still has a humid growing season that requires disease management.",
-      "They guarantee that vines never need drainage planning": "Site selection and drainage remain essential in Virginia's rainfall pattern."
+      "A ridge exposed to passing breezes": "A breeze can mix warmer air into the cold layer.",
+      "A midslope row above the valley floor": "Cold air often moves past a midslope row toward the valley floor.",
+      "A sloping field open at its lower end": "An open lower end gives cold air a route downhill."
     },
     "category": "virginia-and-local-terroir"
   }
 ];
 
+const PRACTICAL_WINE_QUESTIONS = [
+  {
+    "conceptId": "practical:cold-sparkling-wine",
+    "question": "Two bottles of the same sparkling wine are opened without shaking. Why does the colder bottle usually foam less?",
+    "options": [
+      "Cooling makes bubbles rise too slowly to escape",
+      "More of the gas stays dissolved in the colder wine",
+      "Less of the gas can fit in the space above the colder wine",
+      "Cooling makes the bottle seal admit a little outside air"
+    ],
+    "correctAnswer": "More of the gas stays dissolved in the colder wine",
+    "explanation": "Carbon dioxide stays dissolved more readily at lower temperatures, so less gas rushes out when the bottle opens.",
+    "wrongAnswerExplanations": {
+      "Cooling makes bubbles rise too slowly to escape": "Bubble speed can affect the foam in a glass. How much gas escapes when the bottle opens depends mainly on how readily it leaves the liquid.",
+      "Less of the gas can fit in the space above the colder wine": "The gas above the wine takes up the space available in both bottles. Temperature affects the balance between gas in that space and gas dissolved in the wine.",
+      "Cooling makes the bottle seal admit a little outside air": "A sound seal keeps outside air out. The difference develops because temperature affects dissolved gas."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:opened-red-in-refrigerator",
+    "question": "You opened a dry red on Tuesday and want a glass Wednesday. What does refrigerating the reclosed bottle do?",
+    "options": [
+      "Reverses the flavor changes from Tuesday’s opening",
+      "Keeps the tannins tasting softer at serving temperature",
+      "Slows the changes that make the wine lose freshness",
+      "Reduces the wine’s alcohol while the cap is on"
+    ],
+    "correctAnswer": "Slows the changes that make the wine lose freshness",
+    "explanation": "Cool temperatures slow reactions that dull the wine after opening. You can let the next pour warm a little before drinking it.",
+    "wrongAnswerExplanations": {
+      "Reverses the flavor changes from Tuesday’s opening": "Cooling slows further change. It cannot undo changes that already happened.",
+      "Keeps the tannins tasting softer at serving temperature": "A cold red can taste firmer. Refrigeration is useful for preserving it overnight.",
+      "Reduces the wine’s alcohol while the cap is on": "A reclosed bottle retains its alcohol. Cooling protects freshness without changing the wine’s strength."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:settling-sediment",
+    "question": "An older red with visible sediment has been lying on its side. How would you prepare it for a clear pour tomorrow?",
+    "options": [
+      "Move it to the other side and keep it horizontal overnight",
+      "Stand it upright a few minutes before the pour",
+      "Store it neck-down tonight and right it tomorrow",
+      "Stand it upright today and leave it undisturbed"
+    ],
+    "correctAnswer": "Stand it upright today and leave it undisturbed",
+    "explanation": "Standing the bottle upright gives loose sediment time to collect at the base, where it can be left behind when pouring.",
+    "wrongAnswerExplanations": {
+      "Move it to the other side and keep it horizontal overnight": "Turning the bottle moves the deposit, but a horizontal bottle will not collect it at the base.",
+      "Stand it upright a few minutes before the pour": "Fine particles can take hours to settle after a bottle changes position.",
+      "Store it neck-down tonight and right it tomorrow": "Neck-down storage puts the sediment near the pouring opening."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:neutral-tasting-background",
+    "question": "Two reds look similar in a dim restaurant. How could you compare their color more reliably?",
+    "options": [
+      "Tilt matching glasses over white paper under the same light",
+      "Hold the glasses in front of a window to compare how dark they look",
+      "Hold the glasses over a dark table to emphasize their deepest tones",
+      "Pour both wines to the widest point of their respective glasses"
+    ],
+    "correctAnswer": "Tilt matching glasses over white paper under the same light",
+    "explanation": "A neutral white background and even lighting make it easier to judge hue and depth at the thin edge of each tilted glass.",
+    "wrongAnswerExplanations": {
+      "Hold the glasses in front of a window to compare how dark they look": "Backlighting can make the wines look different as daylight and viewing angle shift.",
+      "Hold the glasses over a dark table to emphasize their deepest tones": "A dark surface hides differences in the thinner, lighter-colored part of the wine.",
+      "Pour both wines to the widest point of their respective glasses": "Different glass widths create different depths of wine, which can make identical reds look more or less intense."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:wine-flight",
+    "question": "A tasting room offers a four-wine flight. What does that usually include?",
+    "options": [
+      "Four regular glasses of the same wine for the table",
+      "One full glass of your choice from four listed wines",
+      "Small pours of four wines, served as a set",
+      "A carafe split among four glasses for sharing"
+    ],
+    "correctAnswer": "Small pours of four wines, served as a set",
+    "explanation": "A flight is a set of small samples presented to taste and compare.",
+    "wrongAnswerExplanations": {
+      "Four regular glasses of the same wine for the table": "That’s a group order by the glass. A flight provides a selection to compare.",
+      "One full glass of your choice from four listed wines": "That’s a single by-the-glass order with several choices.",
+      "A carafe split among four glasses for sharing": "A carafe typically holds a single wine for pouring into glasses."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:smell-and-flavor",
+    "question": "With your nose pinched, a sip still tastes tart but seems to lose its peach character. Why?",
+    "options": [
+      "Your tongue still senses acidity, while airflow to your nose is reduced",
+      "Your nose senses acidity, while your tongue stops sensing fruit sugar",
+      "The wine warms in your mouth, reducing the tartness you can smell",
+      "Holding your nose lowers how much saliva mixes with the wine"
+    ],
+    "correctAnswer": "Your tongue still senses acidity, while airflow to your nose is reduced",
+    "explanation": "Tartness is a basic taste. Much of the peach character comes from aromatic compounds reaching your nose from inside your mouth.",
+    "wrongAnswerExplanations": {
+      "Your nose senses acidity, while your tongue stops sensing fruit sugar": "Acidity is still tasted on the tongue. The impression of peach is largely aromatic.",
+      "The wine warms in your mouth, reducing the tartness you can smell": "Wine can warm in the mouth, but this example still tastes tart. The missing peach character comes from reduced airflow.",
+      "Holding your nose lowers how much saliva mixes with the wine": "The key change is how aromas travel from the mouth to the nose. Basic tastes can still come through."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:dessert-sweetness",
+    "question": "A dry white tasted fruity on its own, then seemed sharp beside a sweet lemon tart. What is the best adjustment?",
+    "options": [
+      "Choose a drier white with more acidity",
+      "Choose another dry white with stronger fruit aromas",
+      "Choose a fuller-bodied white with the same level of sweetness",
+      "Choose a white at least as sweet as the tart"
+    ],
+    "correctAnswer": "Choose a white at least as sweet as the tart",
+    "explanation": "Sweet food can make a dry wine seem less fruity and less sweet. A wine at least as sweet as the dessert is a reliable starting point.",
+    "wrongAnswerExplanations": {
+      "Choose a drier white with more acidity": "More acidity can make the contrast feel even sharper if the wine is still drier than the dessert.",
+      "Choose another dry white with stronger fruit aromas": "Fruit aroma can smell sweet, but it won’t supply the sweetness the pairing needs.",
+      "Choose a fuller-bodied white with the same level of sweetness": "Body changes texture. It doesn’t address the difference in sweetness between the wine and the tart."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:chili-and-alcohol",
+    "question": "Two dry whites have similar acidity and fruit. One is 11% alcohol and the other is 14.5%. Which is the better starting point for a dish with lots of chili heat?",
+    "options": [
+      "The 14.5% white, because extra alcohol softens the burn",
+      "The 11% white, because it is less likely to intensify the burn",
+      "The 11% white, because the alcohol level tells you it is sweeter",
+      "The 14.5% white, because more body lowers the heat in each bite"
+    ],
+    "correctAnswer": "The 11% white, because it is less likely to intensify the burn",
+    "explanation": "Lower alcohol usually adds less warmth to a pairing. Chili can make a higher-alcohol wine feel hotter.",
+    "wrongAnswerExplanations": {
+      "The 14.5% white, because extra alcohol softens the burn": "More alcohol can add to the burning sensation.",
+      "The 11% white, because the alcohol level tells you it is sweeter": "Both wines are dry. The difference in alcohol tells you little about how much sugar is left.",
+      "The 14.5% white, because more body lowers the heat in each bite": "A fuller body can match a rich dish. With chili, additional alcohol can still make the pairing feel hotter."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:salt-and-tannin",
+    "question": "A firm red tastes less bitter with salted cheese than with the same cheese without added salt. What explains the change?",
+    "options": [
+      "The salt breaks down the wine’s tannins",
+      "The salt makes the wine taste more acidic",
+      "The salt makes the bitterness less noticeable",
+      "The salt weakens all flavors by the same amount"
+    ],
+    "correctAnswer": "The salt makes the bitterness less noticeable",
+    "explanation": "Salt can make bitterness seem less intense. The next sip may feel softer even though the wine in the glass hasn’t changed.",
+    "wrongAnswerExplanations": {
+      "The salt breaks down the wine’s tannins": "The short pairing changes how the wine is perceived. It does not chemically remove its tannins.",
+      "The salt makes the wine taste more acidic": "Salt can soften perceived sharpness as well as bitterness.",
+      "The salt weakens all flavors by the same amount": "The effects of salt vary across flavors. Fruit can stand out more even as bitterness fades."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:corkage",
+    "question": "A restaurant allows you to bring a bottle for dinner and lists a corkage fee. What does the fee usually cover?",
+    "options": [
+      "Opening and serving the bottle you brought",
+      "Table service for a bottle ordered from the wine list",
+      "The first round of a tasting menu’s wine pairing",
+      "Setting aside the restaurant’s unopened bottles for pickup"
+    ],
+    "correctAnswer": "Opening and serving the bottle you brought",
+    "explanation": "Corkage is the restaurant’s charge for serving a bottle you bring. The fee can apply to bottles with screw caps, too.",
+    "wrongAnswerExplanations": {
+      "Table service for a bottle ordered from the wine list": "That service is normally part of the price of the restaurant’s bottle.",
+      "The first round of a tasting menu’s wine pairing": "A wine pairing is a planned set of wines served with the courses. Corkage applies to wine you bring.",
+      "Setting aside the restaurant’s unopened bottles for pickup": "Takeout wine, where offered, is a sale. Corkage concerns a bottle the guest supplies."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:dormant-pruning-buds",
+    "question": "Why does a vineyard manager count the buds left on a vine when pruning it in winter?",
+    "options": [
+      "To estimate how many roots grew the previous summer",
+      "To calculate how many years the vine can keep producing",
+      "To predict the sugar level of each berry next season",
+      "To manage how many shoots and clusters can grow next season"
+    ],
+    "correctAnswer": "To manage how many shoots and clusters can grow next season",
+    "explanation": "Many retained buds develop into shoots. Some of those shoots will carry the next crop.",
+    "wrongAnswerExplanations": {
+      "To estimate how many roots grew the previous summer": "Counting buds on branches gives little information about the previous year’s roots.",
+      "To calculate how many years the vine can keep producing": "A bud count helps set up the next season. It does not predict the vine’s production life.",
+      "To predict the sugar level of each berry next season": "Berry sugar depends on growing conditions, fruit development, and harvest date."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:cover-crop-erosion",
+    "question": "A vineyard on a slope plants grass between rows. What benefit is most likely during a heavy rain?",
+    "options": [
+      "The grass keeps the grape leaves from staying wet",
+      "The grass helps keep topsoil from washing downhill",
+      "The grass channels water rapidly down the rows",
+      "The grass makes the grapevine roots absorb more water immediately"
+    ],
+    "correctAnswer": "The grass helps keep topsoil from washing downhill",
+    "explanation": "Ground cover slows runoff, and its roots hold soil in place. That matters where rain can wash soil downhill.",
+    "wrongAnswerExplanations": {
+      "The grass keeps the grape leaves from staying wet": "Leaf wetness depends mainly on rain, humidity, and airflow around the canopy.",
+      "The grass channels water rapidly down the rows": "Vegetative cover slows surface flow, making it less likely to carry soil away.",
+      "The grass makes the grapevine roots absorb more water immediately": "Vines take up water over time. The grass primarily changes how rain reaches and moves across the soil."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:selective-hand-harvest",
+    "question": "Ripe and underripe bunches are mixed on the same vines. What advantage does harvesting by hand offer in this situation?",
+    "options": [
+      "It makes underripe berries ripen more evenly after picking",
+      "It makes the same day’s harvest finish sooner",
+      "It lets the crew leave underripe bunches on the vine",
+      "It sorts individual berries as each bunch is picked"
+    ],
+    "correctAnswer": "It lets the crew leave underripe bunches on the vine",
+    "explanation": "A crew can pick bunches individually and return for the ones that need more time.",
+    "wrongAnswerExplanations": {
+      "It makes underripe berries ripen more evenly after picking": "Grapes do not keep ripening after they are picked.",
+      "It makes the same day’s harvest finish sooner": "Machine harvesting is usually faster. Hand picking is useful when a crew needs to be selective.",
+      "It sorts individual berries as each bunch is picked": "Picking selects whole bunches in this situation. Sorting berries within a picked bunch is a separate step."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:targeted-vineyard-watering",
+    "question": "Why might a grower use drip lines instead of overhead sprinklers when water is limited?",
+    "options": [
+      "To put water in a smaller area around each vine",
+      "To water the cover crop between rows and the vines equally",
+      "To cool the leaves directly during the hottest part of the day",
+      "To draw irrigation water from deeper underground"
+    ],
+    "correctAnswer": "To put water in a smaller area around each vine",
+    "explanation": "Drip lines deliver small amounts of water near the vines’ roots. They wet less of the vineyard floor and avoid spraying the whole canopy.",
+    "wrongAnswerExplanations": {
+      "To water the cover crop between rows and the vines equally": "The area between rows usually gets less water from drip lines along the vines.",
+      "To cool the leaves directly during the hottest part of the day": "Overhead sprinklers wet the leaves. Drip lines apply water near the ground.",
+      "To draw irrigation water from deeper underground": "Both systems can use the same source. They differ in how water is applied."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:screwcap-cellaring",
+    "question": "A shop stocks two reds under screw caps. What other information would best help you choose one to cellar?",
+    "options": [
+      "How much wine the producer bottled that year",
+      "How long the wine has been stocked by that shop",
+      "How much the bottle weighs compared with the other",
+      "How earlier vintages of the same wine developed"
+    ],
+    "correctAnswer": "How earlier vintages of the same wine developed",
+    "explanation": "A wine’s structure and a producer’s record of how that wine ages are stronger guides than closure type alone.",
+    "wrongAnswerExplanations": {
+      "How much wine the producer bottled that year": "Production volume does not establish whether the wine gains complexity with age.",
+      "How long the wine has been stocked by that shop": "Time on a shop shelf does not establish the wine’s aging potential.",
+      "How much the bottle weighs compared with the other": "Bottle weight is a packaging decision. It gives little evidence about how the wine will develop."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:used-oak-flavor",
+    "question": "The same wine spends six months in two oak barrels of the same size, one new and one used for several vintages. Which is the most likely difference?",
+    "options": [
+      "The older barrel gives the wine more vanilla and toast",
+      "The new barrel gives the wine more vanilla and toast",
+      "Both barrels give equal oak flavor because they are the same size",
+      "Both wines taste the same at six months and differ only after bottling"
+    ],
+    "correctAnswer": "The new barrel gives the wine more vanilla and toast",
+    "explanation": "Fresh oak generally contributes more oak-derived aroma and flavor. Repeated use removes many of those compounds.",
+    "wrongAnswerExplanations": {
+      "The older barrel gives the wine more vanilla and toast": "A barrel typically gives up less of its oak flavor with each use.",
+      "Both barrels give equal oak flavor because they are the same size": "Size affects how much wine touches wood. The age of the wood also matters.",
+      "Both wines taste the same at six months and differ only after bottling": "Oak flavors can be extracted during the time in the barrel, before bottling."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:pale-rose-timing",
+    "question": "A winemaker using dark-skinned grapes wants a paler rosé. Which change would usually help most?",
+    "options": [
+      "Ferment the separated juice at a cooler temperature",
+      "Age the finished wine longer in a steel tank",
+      "Separate the juice from the skins sooner",
+      "Filter the finished wine through a finer filter"
+    ],
+    "correctAnswer": "Separate the juice from the skins sooner",
+    "explanation": "The juice picks up most of its pigment from the skins. Shorter contact produces a paler wine, all else being equal.",
+    "wrongAnswerExplanations": {
+      "Ferment the separated juice at a cooler temperature": "A cooler fermentation changes its pace and can preserve aromas. It does not undo pigment extraction that has already happened.",
+      "Age the finished wine longer in a steel tank": "Tank aging can change the hue somewhat. It is less direct than limiting extraction at the start.",
+      "Filter the finished wine through a finer filter": "A normal wine filter removes suspended material. It is not the primary way to control the initial color."
+    },
+    "category": "grapes-and-wine-styles"
+  },
+  {
+    "conceptId": "practical:tinted-bottle-light",
+    "question": "Why might a winery choose amber glass instead of clear glass for a fresh white wine?",
+    "options": [
+      "To slow aroma damage caused by light",
+      "To slow spoilage due to oxygen at the closure",
+      "To slow the formation of crystals when chilled",
+      "To slow warming once a bottle is taken from the fridge"
+    ],
+    "correctAnswer": "To slow aroma damage caused by light",
+    "explanation": "Amber glass can protect the wine against light-driven reactions that cause off-aromas. White and sparkling wines are especially susceptible.",
+    "wrongAnswerExplanations": {
+      "To slow spoilage due to oxygen at the closure": "Oxygen at the neck depends on the closure and the headspace, rather than the bottle’s tint.",
+      "To slow the formation of crystals when chilled": "Crystals reflect wine chemistry and temperature. They can form in bottles of any color.",
+      "To slow warming once a bottle is taken from the fridge": "Glass tint is used for light protection. It does not make a refrigerated bottle stay meaningfully colder."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:restaurant-bottle-sample",
+    "question": "A server offers a small first pour from the bottle you ordered. What are you primarily checking at that point?",
+    "options": [
+      "Whether the wine will improve once the food arrives",
+      "Whether the wine matches the critic’s description exactly",
+      "Whether the table likes this wine better than the other bottles on the list",
+      "Whether the wine is sound before the table is served"
+    ],
+    "correctAnswer": "Whether the wine is sound before the table is served",
+    "explanation": "The first taste lets you check that the wine is in sound condition. The label identifies the producer, wine, and vintage.",
+    "wrongAnswerExplanations": {
+      "Whether the wine will improve once the food arrives": "Pairing is a separate decision. The first sip checks the wine as served.",
+      "Whether the wine matches the critic’s description exactly": "Tasting notes can vary. The service check is about the condition of this bottle.",
+      "Whether the table likes this wine better than the other bottles on the list": "A first pour from an ordered bottle is different from a sample offered before choosing."
+    },
+    "category": "tasting-and-service"
+  },
+  {
+    "conceptId": "practical:vacuum-alcohol-removal",
+    "question": "A winery uses a vacuum to remove alcohol from a finished wine. Why use reduced pressure?",
+    "options": [
+      "It keeps alcohol in the liquid while removing the water first",
+      "It allows alcohol to evaporate at a lower temperature",
+      "It removes more alcohol by forcing liquid through a filter",
+      "It uses pressure to make alcohol settle to the bottom"
+    ],
+    "correctAnswer": "It allows alcohol to evaporate at a lower temperature",
+    "explanation": "Liquids evaporate at lower temperatures under reduced pressure. This lets the winery remove alcohol with less heat.",
+    "wrongAnswerExplanations": {
+      "It keeps alcohol in the liquid while removing the water first": "The winery is trying to remove alcohol. The process is set up to collect an alcohol-rich vapor.",
+      "It removes more alcohol by forcing liquid through a filter": "Membrane filtration is another way to reduce alcohol. Vacuum evaporation relies on lower pressure to make vapor.",
+      "It uses pressure to make alcohol settle to the bottom": "Alcohol is mixed throughout the wine. Reduced pressure helps separate it by evaporation."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:egg-whites-in-wine",
+    "question": "A winemaker adds a little egg white to a red wine before bottling. What result is the winemaker aiming for?",
+    "options": [
+      "Adding extra body to the finished wine",
+      "Reducing the acidity of the finished wine",
+      "Softening the wine’s drying grip",
+      "Giving the wine more color stability"
+    ],
+    "correctAnswer": "Softening the wine’s drying grip",
+    "explanation": "Egg-white proteins bind with some tannins and help them settle. Removing those tannins can soften astringency.",
+    "wrongAnswerExplanations": {
+      "Adding extra body to the finished wine": "Egg-white proteins used this way are intended to settle out.",
+      "Reducing the acidity of the finished wine": "Egg-white fining targets tannins, rather than materially lowering acidity.",
+      "Giving the wine more color stability": "Egg-white fining is used to soften astringency. Stabilizing the wine’s color is a separate concern."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:bottle-lot-code",
+    "question": "A customer reports a problem with one bottle. What can the small lot code printed near the base help the winery identify?",
+    "options": [
+      "The group of bottles made or packed in the same batch",
+      "The store where that individual bottle was purchased",
+      "The year the grapes were picked, regardless of bottling date",
+      "The vineyard block where every grape in the bottle grew"
+    ],
+    "correctAnswer": "The group of bottles made or packed in the same batch",
+    "explanation": "A lot code links the bottle to production records for a specific batch, so the winery can narrow down which other bottles to check.",
+    "wrongAnswerExplanations": {
+      "The store where that individual bottle was purchased": "A lot code usually covers many bottles that can be sold by different stores.",
+      "The year the grapes were picked, regardless of bottling date": "The harvest year is the vintage. One vintage can be split across many lots.",
+      "The vineyard block where every grape in the bottle grew": "The lot may include fruit from several places. The code identifies a batch the winery can trace in its records."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:cool-morning-harvest",
+    "question": "A winery can pick the same ripe block at night or during the day. Why might the cellar team request the night pick?",
+    "options": [
+      "The bunches reach the winery with less surface moisture",
+      "The grape skins release less pigment during pressing",
+      "The juice arrives with much lower sugar levels",
+      "The fruit reaches the winery at a lower temperature"
+    ],
+    "correctAnswer": "The fruit reaches the winery at a lower temperature",
+    "explanation": "Cooler fruit retains less field heat. That can help protect freshness before processing and reduce the need for refrigeration.",
+    "wrongAnswerExplanations": {
+      "The bunches reach the winery with less surface moisture": "Dew can dampen fruit before sunrise. Picking at night does not guarantee drier bunches.",
+      "The grape skins release less pigment during pressing": "Color extraction depends on contact with skins and the way the fruit is pressed.",
+      "The juice arrives with much lower sugar levels": "Grape sugar builds over ripening. Picking the same block a few hours earlier does not reliably give much less sugar."
+    },
+    "category": "wine-language-and-production"
+  },
+  {
+    "conceptId": "practical:washington-rain-shadow",
+    "question": "Many wine vineyards in eastern Washington are much drier than the Seattle area. What best explains the difference?",
+    "options": [
+      "The Columbia River carries most of the Pacific moisture out of the region",
+      "The Cascade Mountains intercept moist air from the Pacific",
+      "A lower elevation east of the mountains keeps clouds from forming",
+      "Summer winds from inland provide Seattle with most of its rainfall"
+    ],
+    "correctAnswer": "The Cascade Mountains intercept moist air from the Pacific",
+    "explanation": "Moist Pacific air rises over the mountains and drops much of its rain on the west side. The east side lies in the resulting rain shadow.",
+    "wrongAnswerExplanations": {
+      "The Columbia River carries most of the Pacific moisture out of the region": "The river carries water, but it does not determine how much Pacific moisture falls from the air.",
+      "A lower elevation east of the mountains keeps clouds from forming": "The key difference comes from where moist air rises and rains as it crosses the mountain ranges.",
+      "Summer winds from inland provide Seattle with most of its rainfall": "Seattle’s moisture mainly arrives from the Pacific side. The inland vineyards sit beyond the mountains."
+    },
+    "category": "world-wine-regions"
+  },
+  {
+    "conceptId": "practical:opposite-harvest-seasons",
+    "question": "Two wineries usually harvest their reds in early fall, one in California and one in southern Australia. Which pair of months fits best?",
+    "options": [
+      "March in California and September in Australia",
+      "September in both California and Australia",
+      "September in California and March in Australia",
+      "March in both California and Australia"
+    ],
+    "correctAnswer": "September in California and March in Australia",
+    "explanation": "September is a typical California harvest month. March is also a typical harvest month in southern Australia, where the seasons are reversed.",
+    "wrongAnswerExplanations": {
+      "March in California and September in Australia": "That puts each harvest in the spring of its location.",
+      "September in both California and Australia": "September can work for California, but it is spring in Australia.",
+      "March in both California and Australia": "March fits southern Australia, but it is spring in California."
+    },
+    "category": "world-wine-regions"
+  }
+];
+
 export const WINE_QUIZ_QUESTIONS = [
   ...BASE_WINE_QUESTIONS,
-  ...ADDITIONAL_WINE_QUESTIONS
+  ...ADDITIONAL_WINE_QUESTIONS,
+  ...PRACTICAL_WINE_QUESTIONS
 ];
 
